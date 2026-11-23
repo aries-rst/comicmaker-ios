@@ -50,6 +50,7 @@ targets:
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
         ITSAppUsesNonExemptEncryption: false
+        NSUserTrackingUsageDescription: "This identifier is used to show you more relevant ads. / Этот идентификатор используется для показа более релевантной рекламы."
         NSPhotoLibraryAddUsageDescription: "Comics Maker saves your finished comic pages to your Photos. / Сохраняет готовые страницы комикса в «Фото»."
         NSPhotoLibraryUsageDescription: "Lets you add your own photos to comic panels. / Позволяет добавлять ваши фото в кадры комикса."
         NSCameraUsageDescription: "Lets you take a photo to place in a comic panel. / Позволяет сделать фото для кадра комикса."

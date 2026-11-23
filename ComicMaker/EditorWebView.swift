@@ -38,7 +38,7 @@ final class WeakHandler: NSObject, WKScriptMessageHandler {
 
 final class Bridge: NSObject, WKScriptMessageHandler {
     weak var webView: WKWebView?
-    static let site = URL(string: "https://aresti-labs.web.app")!
+    static let site = URL(string: "https://arestilabs.com")!
 
     func userContentController(_ c: WKUserContentController, didReceive message: WKScriptMessage) {
         guard let body = message.body as? [String: Any], let cmd = body["cmd"] as? String else { return }

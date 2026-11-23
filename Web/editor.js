@@ -321,7 +321,7 @@ function exportFile(fmt,share){
  job.then(b64=>{
   const f=FMT[fmt],base=(S.proj.title||'comic').replace(/[^\wа-яёА-ЯЁ -]/g,'').trim()||'comic',
    name=base+(fmt==='story'?'_story':'')+(fmt!=='pdf'&&S.proj.pages.length>1?'_'+(S.pg+1):'')+'.'+f.ext;
-  if(Native.call(share?'shareFile':'saveFile',JSON.stringify({b64:b64,mime:f.mime,name:name,text:t('shareText')+(IS_IOS?' https://aresti-labs.web.app':' https://play.google.com/store/apps/details?id=com.comicmaker.app')}))) {if(!share) toast(t('exported'));}
+  if(Native.call(share?'shareFile':'saveFile',JSON.stringify({b64:b64,mime:f.mime,name:name,text:t('shareText')+(IS_IOS?' https://arestilabs.com':' https://play.google.com/store/apps/details?id=com.comicmaker.app')}))) {if(!share) toast(t('exported'));}
   else {const anchor=()=>{const a=document.createElement('a');a.href='data:'+f.mime+';base64,'+b64;a.download=name;document.body.appendChild(a);a.click();a.remove();toast(t('exported'));};
    if(window.claude&&typeof window.claude.use==='function'){ // test page published inside Claude: downloads go through its save dialog
     const raw=atob(b64),bin=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bin[i]=raw.charCodeAt(i);

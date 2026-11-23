@@ -8,7 +8,7 @@ import UserMessagingPlatform
 /// Ads stay OFF until App Store approval (portfolio rule). To enable: ADS_ENABLED = true, add NSUserTrackingUsageDescription
 /// back to project.yml (ATT prompt), update the App Privacy answers in App Store Connect, rebuild.
 enum AdManager {
-    static let ADS_ENABLED = false
+    static let ADS_ENABLED = true
     static let BANNER_ID = "ca-app-pub-9638598348702189/6532851735"
     static let INTERSTITIAL_ID = "ca-app-pub-9638598348702189/9957091426"
     static let MIN_INTERVAL: TimeInterval = 90
