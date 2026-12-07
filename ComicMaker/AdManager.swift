@@ -11,7 +11,7 @@ enum AdManager {
     static let ADS_ENABLED = true
     static let BANNER_ID = "ca-app-pub-9638598348702189/6532851735"
     static let INTERSTITIAL_ID = "ca-app-pub-9638598348702189/9957091426"
-    static let MIN_INTERVAL: TimeInterval = 90
+    static let MIN_INTERVAL: TimeInterval = 180
     private static var started = false
     private static var inter: InterstitialAd?
     private static var lastShown = Date.distantPast
