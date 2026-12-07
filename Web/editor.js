@@ -1,4 +1,4 @@
-/* Comic Maker editor — offline, runs inside Android WebView / iOS WKWebView / any browser */
+/* Comic Maker editor — offline, runs inside iOS WKWebView */
 (function(){
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -36,11 +36,9 @@ const translit=s=>S.lang==='ru'?s:s.split('').map(ch=>{const lo=ch.toLowerCase()
 const countryName=c=>L2(I.countries[c],c);
 
 /* ---------- native bridge ---------- */
-const IS_IOS=!!(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.native);
 const Native={
  call(cmd,data){
   try{
-   if(window.AndroidBridge&&typeof window.AndroidBridge[cmd]==='function'){window.AndroidBridge[cmd](data==null?'':String(data));return true;}
    if(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers.native){window.webkit.messageHandlers.native.postMessage({cmd:cmd,data:data==null?'':String(data)});return true;}
   }catch(e){}
   return false;
@@ -277,7 +275,7 @@ function renderCanvas(page,width){
  if(document.fonts&&!renderCanvas.f){renderCanvas.f=1;return document.fonts.load('40px Pangolin','АбвAbc').catch(()=>{}).then(()=>renderCanvas(page,width));}
  const svg=pageSvg(page,true), c=document.createElement('canvas');c.width=width;c.height=Math.round(width*PAGE_H/PAGE_W);
  const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
- if(window.Canvg){ // draw with JS renderer: identical result on every phone (WebView SVG-to-image is unreliable on Android)
+ if(window.Canvg){ // draw with JS renderer: identical result on every phone (WebView SVG-to-image is unreliable)
   const v=window.Canvg.fromString(x,svg,{ignoreAnimation:true,ignoreMouse:true,ignoreClear:true});
   v.resize(c.width,c.height,'xMidYMid meet');
   return v.render().then(()=>c);
@@ -321,7 +319,7 @@ function exportFile(fmt,share){
  job.then(b64=>{
   const f=FMT[fmt],base=(S.proj.title||'comic').replace(/[^\wа-яёА-ЯЁ -]/g,'').trim()||'comic',
    name=base+(fmt==='story'?'_story':'')+(fmt!=='pdf'&&S.proj.pages.length>1?'_'+(S.pg+1):'')+'.'+f.ext;
-  if(Native.call(share?'shareFile':'saveFile',JSON.stringify({b64:b64,mime:f.mime,name:name,text:t('shareText')+(IS_IOS?' https://arestilabs.com':' https://play.google.com/store/apps/details?id=com.comicmaker.app')}))) {if(!share) toast(t('exported'));}
+  if(Native.call(share?'shareFile':'saveFile',JSON.stringify({b64:b64,mime:f.mime,name:name,text:t('shareText')+' https://arestilabs.com'}))) {if(!share) toast(t('exported'));}
   else {const anchor=()=>{const a=document.createElement('a');a.href='data:'+f.mime+';base64,'+b64;a.download=name;document.body.appendChild(a);a.click();a.remove();toast(t('exported'));};
    if(window.claude&&typeof window.claude.use==='function'){ // test page published inside Claude: downloads go through its save dialog
     const raw=atob(b64),bin=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bin[i]=raw.charCodeAt(i);
@@ -342,36 +340,9 @@ function renderLang(){
  $$('#lang [data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 }
 
-/* ---------- cross-promo: other ARESTI Labs apps (Android only — the iOS build has no Play Store links) ---------- */
-const PROMO=[
- ['com.chesspuzzledaily.app','♟️','Шахматная задача — Ход дня','Chess Puzzle of the Day','Shaxmat masalasi — Kun yurishi'],
- ['com.nardygame.app','🎲','Нарды','Backgammon','Nardi'],
- ['com.checkersgame.app','⚪','Шашки','Checkers','Shashka'],
- ['com.dominogame.app','🀄','Домино','Dominoes','Domino'],
- ['com.durakgame.app','🃏','Дурак','Durak','Durak'],
- ['com.trueorlie.quiz','🤔','Правда или Ложь?','True or Lie?','Rost yoki yolg‘on?'],
- ['com.rareanimals.quiz','🦁','Редкие животные','Rare Animals','Noyob hayvonlar'],
- ['com.flagsquiz.quiz','🏳️','Флаги мира','World Flags','Dunyo bayroqlari'],
- ['com.capitalsquiz.quiz','🌍','Столицы мира','World Capitals','Dunyo poytaxtlari'],
- ['com.catsquiz.quiz','🐱','Породы кошек','Cat Breeds','Mushuk zotlari'],
- ['com.dogsquiz.quiz','🐶','Породы собак','Dog Breeds','It zotlari'],
- ['com.dinoquiz.quiz','🦖','Динозавры','Dinosaurs','Dinozavrlar'],
- ['com.seacreaturesquiz.quiz','🐠','Морские обитатели','Sea Creatures','Dengiz jonzotlari'],
- ['com.weaponsquiz.quiz','⚔️','Холодное оружие','Edged Weapons','Sovuq qurol'],
- ['com.actorquiz.quiz','🎬','Звёзды кино','Movie Stars','Kino yulduzlari'],
- ['com.authorsquiz.quiz','📚','Авторы и произведения','Authors & Works','Mualliflar va asarlar'],
- ['com.myfamilytree.app','🌳','Моё древо','My Family Tree','Mening daraxtim'],
- ['com.myoffice.app','🏢','MyOffice','MyOffice','MyOffice'],
- ['com.pickles.app','🥒','Соленья и маринады','Pickles & Marinades','Tuzlamalar va marinadlar'],
- ['com.autoindicator.app','🚨','Авто: ошибки на табло','Dashboard Warning Lights','Avto: panel chiroqlari'],
- ['com.buildpc.app','🖥️','Мастер ПК','PC Builder','Kompyuter ustasi'],
- ['com.builder.app','🏠','Строитель','Builder','Quruvchi'],
-];
+/* ---------- link to the ARESTI Labs website ---------- */
 function promoHtml(){
- if(IS_IOS) return `<div class="promo"><div class="promo-t">${t('moreGames')}</div><div class="promo-row"><button class="promo-chip" id="bSite"><span>🌐</span>${t('allApps')}</button></div></div>`;
- if(!window.AndroidBridge||typeof window.AndroidBridge.openStore!=='function') return '';
- const li={ru:2,en:3,uz:4}[S.lang]||3;
- return `<div class="promo"><div class="promo-t">${t('moreGames')}</div><div class="promo-row">${PROMO.map(p=>`<button class="promo-chip" data-pkg="${p[0]}"><span>${p[1]}</span>${p[li]}</button>`).join('')}<button class="promo-chip" id="bSite"><span>🌐</span>${t('allApps')}</button></div></div>`;
+ return `<div class="promo"><div class="promo-t">${t('moreGames')}</div><div class="promo-row"><button class="promo-chip" id="bSite"><span>🌐</span>${t('allApps')}</button></div></div>`;
 }
 function renderHome(){
  const th=dailyTheme();
@@ -383,11 +354,10 @@ function renderHome(){
  <button class="big" id="bTheme">${ic('palette')}${t('uiTheme')}</button>
  <button class="big" id="bHelp">${ic('help')}${t('help')}</button>
  <button class="big" id="bOrient">${ic('rotate')}${t('orient')}: ${t('or_'+orient())}</button>
- ${IS_IOS?'':`<button class="big" id="bExit">${ic('exit')}${t('exit')}</button>`}${promoHtml()}</div>`;
- $$('#home .promo-chip[data-pkg]').forEach(b=>b.onclick=()=>Native.call('openStore',b.dataset.pkg));const bs=$('#bSite');if(bs)bs.onclick=()=>Native.call('openSite','');
+ ${promoHtml()}</div>`;
+ const bs=$('#bSite');if(bs)bs.onclick=()=>Native.call('openSite','');
  $('#bNew').onclick=()=>renderLayouts('new'); $('#bMy').onclick=renderMy; $('#bLang').onclick=()=>{renderLang();show('lang');};
  $('#bDay').onclick=()=>renderLayouts('new',th);
- if($('#bExit'))$('#bExit').onclick=()=>{if(!Native.call('exitApp')) toast(t('exit'));};
  $('#bTheme').onclick=pickUiTheme;$('#bHelp').onclick=showHelp;
  $('#bOrient').onclick=()=>{const o=['portrait','landscape','auto'],n=o[(o.indexOf(orient())+1)%3];store.set('comics.orient',n);applyOrient();renderHome();};
 }

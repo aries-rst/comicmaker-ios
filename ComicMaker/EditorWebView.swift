@@ -49,7 +49,7 @@ final class Bridge: NSObject, WKScriptMessageHandler {
         case "shareFile": handleFile(data, share: true)
         case "openSite": UIApplication.shared.open(Bridge.site)
         case "setOrientation": Orientation.apply(data)
-        default: break   // openStore / exitApp are Android-only
+        default: break  
         }
     }
 

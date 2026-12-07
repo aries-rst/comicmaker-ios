@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .sheetbox{max-height:90vh}
 }
 
-/* cross-promo row on the home screen (Android) */
+/* cross-promo row on the home screen */
 .promo{width:100%;margin-top:18px}
 .promo-t{font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;opacity:.65;margin:0 0 8px 2px}
 .promo-row{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}

@@ -6,7 +6,6 @@ ui: {
  newComic:{ru:'Новый комикс',en:'New comic',uz:'Yangi komiks'},
  myComics:{ru:'Мои комиксы',en:'My comics',uz:'Mening komikslarim'},
  language:{ru:'Язык',en:'Language',uz:'Til'},
- exit:{ru:'Выход',en:'Exit',uz:'Chiqish'},
  moreGames:{ru:'Больше игр от ARESTI Labs',en:'More games from ARESTI Labs',uz:'ARESTI Labs’dan boshqa o‘yinlar'},
  chooseLayout:{ru:'Выберите раскладку страницы',en:'Choose a page layout',uz:'Sahifa ko‘rinishini tanlang'},
  panelsN:{ru:'кадров',en:'panels',uz:'kadr'},
