@@ -9,6 +9,7 @@ on:
 
 jobs:
   build:
+    if: github.event_name == 'pull_request'   # the signed job below compiles the same code
     runs-on: xcode-27
     steps:
       - name: Checkout
@@ -42,8 +43,7 @@ jobs:
 
   ipa:
     name: Build & export signed IPA
-    runs-on: xcode-27
-    needs: build
+    runs-on: macos-26-intel   # arm64 machines (xcode-27) are often out: "not acquired by Runner"
     env:
       TEAM_ID: UWM7LPNBH6
       BUNDLE_ID: com.aries-rst.comicmaker.app
