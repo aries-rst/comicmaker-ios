@@ -12,6 +12,7 @@ struct EditorWebView: UIViewRepresentable {
         let cfg = WKWebViewConfiguration()
         cfg.websiteDataStore = .default()                 // localStorage keeps the user's comics
         cfg.userContentController.add(WeakHandler(context.coordinator), name: "native")
+        cfg.userContentController.addUserScript(WKUserScript(source: Store.shared.infoScript, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         cfg.preferences.javaScriptCanOpenWindowsAutomatically = false
         let wv = WKWebView(frame: .zero, configuration: cfg)
         wv.isOpaque = false
@@ -21,6 +22,9 @@ struct EditorWebView: UIViewRepresentable {
         wv.allowsLinkPreview = false
         if #available(iOS 16.4, *) { wv.isInspectable = false }
         context.coordinator.webView = wv
+        Store.shared.onChange = { [weak wv] event in     // price loaded, purchase or restore finished
+            wv?.evaluateJavaScript("\(Store.shared.infoScript);window.ComicApp&&window.ComicApp.onPremium('\(event)')", completionHandler: nil)
+        }
         if let index = Bundle.main.url(forResource: "index", withExtension: "html", subdirectory: "Web") {
             wv.loadFileURL(index, allowingReadAccessTo: index.deletingLastPathComponent())
         }
@@ -39,15 +43,18 @@ final class WeakHandler: NSObject, WKScriptMessageHandler {
 final class Bridge: NSObject, WKScriptMessageHandler {
     weak var webView: WKWebView?
     static let site = URL(string: "https://arestilabs.com")!
+    static let privacy = URL(string: "https://arestilabs.com/privacy")!
 
     func userContentController(_ c: WKUserContentController, didReceive message: WKScriptMessage) {
         guard let body = message.body as? [String: Any], let cmd = body["cmd"] as? String else { return }
         let data = body["data"] as? String ?? ""
         switch cmd {
-        case "showInterstitial": AdManager.maybeInterstitial()
         case "saveFile": handleFile(data, share: false)
         case "shareFile": handleFile(data, share: true)
         case "openSite": UIApplication.shared.open(Bridge.site)
+        case "openPrivacy": UIApplication.shared.open(Bridge.privacy)
+        case "buyPremium": Task { await Store.shared.buy() }
+        case "restorePremium": Task { await Store.shared.restore() }
         case "setOrientation": Orientation.apply(data)
         default: break  
         }
@@ -59,7 +66,9 @@ final class Bridge: NSObject, WKScriptMessageHandler {
         guard let d = json.data(using: .utf8), let p = try? JSONDecoder().decode(FilePayload.self, from: d),
               let bytes = Data(base64Encoded: p.b64) else { return }
         if !share && p.mime.hasPrefix("image/") {
-            saveToPhotos(bytes) { ok in if !ok { self.presentShare(bytes, name: p.name, text: nil) } }
+            saveToPhotos(bytes) { ok in
+                if ok { AdManager.maybeInterstitial() } else { self.presentShare(bytes, name: p.name, text: nil) }
+            }
         } else {
             presentShare(bytes, name: p.name, text: share ? p.text : nil)   // PDF → «Сохранить в Файлы»
         }
@@ -83,6 +92,11 @@ final class Bridge: NSObject, WKScriptMessageHandler {
         DispatchQueue.main.async {
             guard let vc = AdManager.topVC() else { return }
             let av = UIActivityViewController(activityItems: items, applicationActivities: nil)
+            if text == nil {      // "Save" (not "Share"): the ad comes only after the sheet is closed
+                av.completionWithItemsHandler = { _, done, _, _ in
+                    if done { DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { AdManager.maybeInterstitial() } }
+                }
+            }
             if let pop = av.popoverPresentationController { pop.sourceView = vc.view; pop.sourceRect = CGRect(x: vc.view.bounds.midX, y: vc.view.bounds.maxY - 80, width: 1, height: 1) }
             vc.present(av, animated: true)
         }

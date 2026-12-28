@@ -4,13 +4,15 @@ import AppTrackingTransparency
 import GoogleMobileAds
 import UserMessagingPlatform
 
-/// Banner under the editor + interstitial on save/share (not more often than every 180 s).
+/// Banner under the editor + interstitial after a comic has been saved (not more often than every 180 s).
+/// Nothing is loaded or shown when Premium is bought.
 enum AdManager {
     static let ADS_ENABLED = true
     static let BANNER_ID = "ca-app-pub-9638598348702189/6532851735"
     static let INTERSTITIAL_ID = "ca-app-pub-9638598348702189/9957091426"
     static let MIN_INTERVAL: TimeInterval = 180
     private static var started = false
+    private static var premium = UserDefaults.standard.bool(forKey: "premium")   // written by Store
     private static var inter: InterstitialAd?
     private static var lastShown = Date.distantPast
     private static let delegate = FSDelegate()
@@ -23,7 +25,7 @@ enum AdManager {
 
     /// Consent (UMP) → ATT → SDK
     static func initialize() {
-        if !ADS_ENABLED { return }
+        if !ADS_ENABLED || premium { return }
         Task { @MainActor in
             do {
                 try await ConsentInformation.shared.requestConsentInfoUpdate(with: RequestParameters())
@@ -35,7 +37,7 @@ enum AdManager {
         }
     }
     private static func start() {
-        if started { return }
+        if started || premium { return }
         started = true
         MobileAds.shared.start(completionHandler: nil)
         loadInter()
@@ -45,7 +47,7 @@ enum AdManager {
         InterstitialAd.load(with: INTERSTITIAL_ID, request: Request()) { ad, _ in inter = ad }
     }
     static func maybeInterstitial() {
-        guard ADS_ENABLED && started else { return }
+        guard ADS_ENABLED && started && !premium else { return }
         DispatchQueue.main.async {
             guard let ad = inter, let vc = topVC() else { loadInter(); return }
             if Date().timeIntervalSince(lastShown) < MIN_INTERVAL { return }
@@ -54,6 +56,13 @@ enum AdManager {
             lastShown = Date()
             ad.present(from: vc)
         }
+    }
+    /// Premium bought: the banner disappears at once. Premium gone (refund): ads come back.
+    static func premiumChanged(_ active: Bool) {
+        premium = active
+        if active { inter = nil; AdState.shared.bannerVisible = false }
+        else if started { AdState.shared.bannerVisible = true; loadInter() }
+        else { initialize() }
     }
     static func showPrivacy() {
         guard let vc = topVC() else { return }

@@ -6,6 +6,7 @@ ui: {
  newComic:{ru:'Новый комикс',en:'New comic',uz:'Yangi komiks'},
  myComics:{ru:'Мои комиксы',en:'My comics',uz:'Mening komikslarim'},
  language:{ru:'Язык',en:'Language',uz:'Til'},
+ 
  moreGames:{ru:'Больше игр от ARESTI Labs',en:'More games from ARESTI Labs',uz:'ARESTI Labs’dan boshqa o‘yinlar'},
  chooseLayout:{ru:'Выберите раскладку страницы',en:'Choose a page layout',uz:'Sahifa ko‘rinishini tanlang'},
  panelsN:{ru:'кадров',en:'panels',uz:'kadr'},
@@ -228,3 +229,17 @@ Object.assign(window.I18N.outfitX,{knight_full:{ru:'Рыцарь в полных
 Object.assign(window.I18N.ui,{allApps:{ru:'Все приложения — сайт',en:'All apps — website',uz:'Barcha ilovalar — sayt'}});
 Object.assign(window.I18N.ui,{uiTheme:{ru:'Цветовая тема',en:'Color theme',uz:'Rang mavzusi'},help:{ru:'Как пользоваться',en:'How to use',uz:'Qanday foydalanish'},
 th_sun:{ru:'Солнечная',en:'Sunny',uz:'Quyoshli'},th_sky:{ru:'Небо',en:'Sky',uz:'Osmon'},th_mint:{ru:'Мята',en:'Mint',uz:'Yalpiz'},th_rose:{ru:'Розовая',en:'Rose',uz:'Pushti'},th_lavender:{ru:'Лаванда',en:'Lavender',uz:'Lavanda'},th_orange:{ru:'Апельсин',en:'Orange',uz:'Apelsin'},th_stone:{ru:'Графит',en:'Graphite',uz:'Grafit'}});
+Object.assign(window.I18N.ui,{artStyle:{ru:'Стиль рисунка',en:'Drawing style',uz:'Chizma uslubi'},artNew:{ru:'Новый',en:'New',uz:'Yangi'},artOld:{ru:'Классический',en:'Classic',uz:'Klassik'},privacy:{ru:'Политика конфиденциальности',en:'Privacy policy',uz:'Maxfiylik siyosati'}});
+Object.assign(window.I18N.props,{snowman:['Snowman','Qorbobo']});
+
+Object.assign(window.I18N.ui,{hc_family:{ru:"Семья и друзья",en:"Family and friends",uz:"Oila va do‘stlar"},hc_work:{ru:"Профессии",en:"Jobs",uz:"Kasblar"},hc_world:{ru:"Народы мира",en:"Peoples of the world",uz:"Dunyo xalqlari"},hc_tale:{ru:"Сказка",en:"Fairy tale",uz:"Ertak"},hc_food:{ru:"Весёлая еда",en:"Funny food",uz:"Quvnoq taomlar"},bc_rooms:{ru:'Дом',en:'Home',uz:'Uy'},bc_city:{ru:'Город и места',en:'Town and places',uz:'Shahar va joylar'},bc_nature:{ru:'Природа',en:'Nature',uz:'Tabiat'},bc_night:{ru:'Ночь',en:'Night',uz:'Tun'},bc_tale:{ru:'Море и сказка',en:'Sea and tales',uz:'Dengiz va ertak'},bc_plain:{ru:'Фото и цвет',en:'Photo and colour',uz:'Foto va rang'},oc_school:{ru:'Школа',en:'School',uz:'Maktab'},oc_things:{ru:'Вещи',en:'Things',uz:'Buyumlar'},oc_home:{ru:'Дом',en:'Home',uz:'Uy'},oc_kitchen:{ru:'Кухня',en:'Kitchen',uz:'Oshxona'},oc_tools:{ru:'Инструменты',en:'Tools',uz:'Asboblar'},oc_nature:{ru:'Природа и улица',en:'Outdoors',uz:'Tabiat va ko‘cha'},oc_transport:{ru:'Транспорт',en:'Transport',uz:'Transport'},oc_fun:{ru:'Праздник и игры',en:'Fun and parties',uz:'Bayram va o‘yinlar'},oc_tale:{ru:'Сказка',en:'Fairy tale',uz:'Ertak'},art3d:{ru:'3D',en:'3D',uz:'3D'},art3dFixed:{ru:'Стиль 3D выбирается при создании комикса',en:'3D is chosen when a comic is created',uz:'3D uslubi komiks yaratishda tanlanadi'},pasteStyle:{ru:'Этот элемент из комикса другого стиля',en:'This item is from a comic in another style',uz:'Bu element boshqa uslubdagi komiksdan'}});
+
+Object.assign(window.I18N.ui,{settings:{ru:'Настройки',en:'Settings',uz:'Sozlamalar'},premium:{ru:'Премиум',en:'Premium',uz:'Premium'},
+prem1:{ru:'Никакой рекламы',en:'No ads at all',uz:'Reklama umuman yo‘q'},
+prem2:{ru:'Картинки для историй (9:16) без подписи приложения',en:'9:16 story pictures without the app caption',uz:'9:16 storis rasmlari ilova yozuvisiz'},
+prem3:{ru:'Платите один раз — и навсегда',en:'Pay once, keep it forever',uz:'Bir marta to‘laysiz — doimiy ishlaydi'},
+premBuy:{ru:'Купить',en:'Buy',uz:'Sotib olish'},premRestore:{ru:'Восстановить покупку',en:'Restore purchase',uz:'Xaridni tiklash'},
+premNote:{ru:'Все герои, позы и истории бесплатны и без премиума.',en:'All characters, poses and stories are free without Premium too.',uz:'Barcha qahramonlar, holatlar va hikoyalar premiumsiz ham bepul.'},
+premOn:{ru:'Премиум включён',en:'Premium is active',uz:'Premium yoqilgan'},premThanks:{ru:'Спасибо! Премиум включён ⭐',en:'Thank you! Premium is active ⭐',uz:'Rahmat! Premium yoqildi ⭐'},
+premPending:{ru:'Платёж обрабатывается',en:'Payment is being processed',uz:'To‘lov qayta ishlanmoqda'},premNone:{ru:'Покупка не найдена',en:'No purchase found',uz:'Xarid topilmadi'},
+premNA:{ru:'App Store сейчас недоступен',en:'App Store is unavailable now',uz:'App Store hozir mavjud emas'}});

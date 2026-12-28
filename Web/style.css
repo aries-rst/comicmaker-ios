@@ -88,7 +88,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .sheetbox{max-height:90vh}
 }
 
-/* cross-promo row on the home screen */
+/* link to the site on the home screen */
 .promo{width:100%;margin-top:18px}
 .promo-t{font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;opacity:.65;margin:0 0 8px 2px}
 .promo-row{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -146,3 +146,45 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .helpitem{display:flex;gap:12px;align-items:flex-start;background:var(--bar);border:2px solid var(--ink);border-radius:14px;padding:10px 12px}
 .helpe{font-size:28px;line-height:1}
 .helpitem b{font-size:16px}.helpitem p{margin:4px 0 0;font-size:14px;line-height:1.4;color:#333}
+
+.promo-row{flex-wrap:wrap;justify-content:center}
+
+.artrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px 16px 0;max-width:560px}
+.artc{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border:3px solid var(--ink);border-radius:14px;background:#fff;font-size:14px;font-weight:700}
+.artc svg{width:100%;aspect-ratio:1/1;display:block;overflow:hidden;border-radius:8px}
+.artc.on{background:var(--accent);box-shadow:0 3px 0 var(--ink)}
+#sheet .catrow{flex:none;padding-bottom:8px}
+
+/* 1.9: a 3D picture behind the home screen, the language screen and the lists */
+.hbg{position:fixed;inset:0;z-index:0;background:#8fd0f7 url(ui/home.webp) center bottom/cover no-repeat}
+.hbg::after{content:"";position:absolute;inset:0;background:var(--bar);opacity:.28;mix-blend-mode:multiply}
+.hm{position:relative;z-index:1;padding:14px 0 18px;gap:10px}
+.hm h1{margin:0;font:400 clamp(30px,9.4vw,40px)/1.05 Pangolin,system-ui,sans-serif;color:#1b1b1b;text-shadow:3px 0 #fff,-3px 0 #fff,0 3px #fff,0 -3px #fff,2px 2px #fff,-2px 2px #fff,2px -2px #fff,-2px -2px #fff,0 5px 8px rgba(0,0,0,.25)}
+.team{margin:0 -14px -13px;line-height:0;pointer-events:none}.team img{width:100%;height:auto;display:block}
+.langs{display:flex;flex-direction:column;gap:12px;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:0 4px 0 var(--ink);position:relative}
+.hm .daycard{position:relative}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hgrid .big,.hexit{min-height:46px;padding:6px 8px;font-size:14.5px;line-height:1.15;gap:7px;box-shadow:0 3px 0 var(--ink)}
+.hgrid .ic,.hexit .ic{width:22px;height:22px;flex:none}
+.hm .promo{background:rgba(255,255,255,.88);border-radius:16px;padding:10px 8px;margin-top:4px}
+#my,#layouts{isolation:isolate}
+#my::before,#layouts::before{content:"";position:absolute;inset:0;z-index:-1;background:url(ui/home.webp) center bottom/cover no-repeat;opacity:.38}
+@media (orientation:landscape) and (max-height:560px){
+ .hm{width:min(720px,92vw);max-height:none;overflow:visible;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;align-items:start}
+ .hm h1{grid-column:1;font-size:30px}.hm .team{grid-column:1;margin:0 0 -11px;grid-row:2/span 3}.hm .daycard,.hm .langs{grid-column:2;grid-row:1/span 2}
+ .hm>.big,.hm>.hgrid{grid-column:2}.hm .promo{grid-column:1/-1}.hbg{background-position:center 78%}
+}
+
+/* 1.9: settings and Premium */
+.hgrid.one{grid-template-columns:1fr}
+.prem{background:linear-gradient(#ffe98a,#ffc93c)!important}.pe{font-size:20px;line-height:1}
+.setbox{overflow:auto;padding:12px 14px 18px;display:flex;flex-direction:column;gap:10px}
+.setrow{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:8px 14px;border:3px solid var(--ink);border-radius:14px;background:#fff;text-align:left;box-shadow:0 3px 0 var(--ink)}
+.setrow:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.setrow .ic{width:26px;height:26px;flex:none}.setrow i{font-style:normal;font-size:22px;width:26px;text-align:center;flex:none}
+.setrow b{flex:1;font-size:16px;line-height:1.2}.setrow span{font-size:14px;color:#444;text-align:right}
+.setver{text-align:center;font-size:12px;color:var(--muted)}
+.premlist{list-style:none;margin:4px 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:17px;font-weight:700;line-height:1.3}
+.premlist li{padding-left:30px;position:relative}.premlist li::before{content:"⭐";position:absolute;left:0}
+.premon{padding:14px;text-align:center;font-size:18px;font-weight:800;border:3px solid var(--ink);border-radius:14px;background:#dff6df}
+.premnote{margin:0;text-align:center;font-size:13px;color:var(--muted)}

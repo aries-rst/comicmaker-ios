@@ -6,7 +6,7 @@ struct ComicMakerApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     var body: some Scene {
         WindowGroup {
-            RootView().onAppear { AdManager.initialize() }
+            RootView().onAppear { Store.shared.start(); AdManager.initialize() }
         }
     }
 }
@@ -45,7 +45,7 @@ struct RootView: View {
         }
         .background(Color(red: 1.0, green: 0.957, blue: 0.788).ignoresSafeArea())
         .overlay(alignment: .bottomLeading) {
-            if ads.privacyRequired {
+            if ads.privacyRequired && ads.bannerVisible {
                 Button { AdManager.showPrivacy() } label: {
                     Text("🔒").font(.system(size: 18))
                         .frame(width: 40, height: 40)

@@ -11,7 +11,7 @@ const LAYOUTS={
  '4':[[20,20,470,670],[510,20,470,670],[20,710,470,670],[510,710,470,670]],
  '6':[[20,20,470,440],[510,20,470,440],[20,480,470,440],[510,480,470,440],[20,940,470,440],[510,940,470,440]]
 };
-const ICON={food:'M24 14 C16 8 8 12 8 24 C8 36 16 42 24 40 C32 42 40 36 40 24 C40 12 32 8 24 14Z M24 14 Q24 8 28 5',frame:'M6 14 V6 H14 M34 6 H42 V14 M42 34 V42 H34 M14 42 H6 V34 M24 14 a5 5 0 1 0 0.1 0 M16 34 Q16 24 24 24 Q32 24 32 34',font:'M10 40 L22 8 H26 L38 40 M15 28 H33',undo:'M14 18 H30 Q40 18 40 28 Q40 38 30 38 H18 M14 18 l8 -8 M14 18 l8 8',person:'M24 8 a7 7 0 1 0 0.1 0 M10 42 Q10 24 24 24 Q38 24 38 42',bubble:'M8 10 H40 V32 H22 L14 40 V32 H8Z',text:'M10 12 H38 M24 12 V40 M18 40 H30',image:'M6 10 H42 V38 H6Z M6 32 L18 22 L28 30 L34 24 L42 32 M32 16 a3 3 0 1 0 0.1 0',help:'M24 6 a18 18 0 1 0 0.1 0 M18 19 Q18 12 24 12 Q30 12 30 18 Q30 23 24 25 V29 M24 35 V36',star:'M24 6 L29 18 L42 19 L32 27 L35 40 L24 33 L13 40 L16 27 L6 19 L19 18Z',layers:'M24 8 L42 18 L24 28 L6 18Z M6 26 L24 36 L42 26 M6 34 L24 44 L42 34',trash:'M10 14 H38 M18 14 V8 H30 V14 M13 14 L15 42 H33 L35 14 M20 20 V36 M28 20 V36',flip:'M24 6 V42 M20 12 L8 36 H20Z M28 12 L40 36 H28Z',share:'M36 10 a5 5 0 1 0 0.1 0 M12 24 a5 5 0 1 0 0.1 0 M36 38 a5 5 0 1 0 0.1 0 M16 22 L32 13 M16 26 L32 35',save:'M8 8 H34 L40 14 V40 H8Z M14 8 V18 H32 V8 M14 40 V28 H34 V40',download:'M24 8 V32 M14 22 L24 32 L34 22 M8 40 H40',panels:'M6 6 H42 V42 H6Z M24 6 V42 M6 24 H24',face:'M24 6 a18 18 0 1 0 0.1 0 M17 19 v2 M31 19 v2 M15 29 Q24 38 33 29',pose:'M24 6 a4 4 0 1 0 0.1 0 M24 14 V28 M24 18 L12 12 M24 18 L36 24 M24 28 L16 42 M24 28 L34 40',palette:'M24 6 Q42 6 42 22 Q42 30 34 30 H30 Q26 30 28 36 Q30 42 24 42 Q6 42 6 24 Q6 6 24 6Z M16 18 a2 2 0 1 0 0.1 0 M24 13 a2 2 0 1 0 0.1 0 M32 18 a2 2 0 1 0 0.1 0',zoomin:'M20 6 a14 14 0 1 0 0.1 0 M30 30 L42 42 M14 20 H26 M20 14 V26',zoomout:'M20 6 a14 14 0 1 0 0.1 0 M30 30 L42 42 M14 20 H26',hat:'M8 32 H40 M14 32 Q14 12 24 12 Q34 12 34 32',plus:'M24 8 V40 M8 24 H40',back:'M30 8 L14 24 L30 40',up:'M24 40 V10 M12 22 L24 10 L36 22',down:'M24 8 V38 M12 26 L24 38 L36 26',rotate:'M38 24 A14 14 0 1 1 30 11 M30 4 V12 H38',hand:'M16 40 V20 Q16 16 20 16 Q24 16 24 20 V14 Q24 10 28 10 Q32 10 32 14 V22 Q36 20 38 24 V30 Q38 42 26 42 Z',paw:'M14 30 a6 6 0 1 0 0.1 0 M34 30 a6 6 0 1 0 0.1 0 M24 22 a6 6 0 1 0 0.1 0 M24 36 Q14 44 18 40 Q24 32 30 40 Q34 44 24 36',sound:'M8 18 H16 L28 8 V40 L16 30 H8Z M34 16 Q40 24 34 32',box:'M8 16 L24 8 L40 16 V34 L24 42 L8 34Z M8 16 L24 24 L40 16 M24 24 V42',body:'M24 6 a5 5 0 1 0 0.1 0 M16 18 H32 L30 32 H18Z M18 32 L16 44 M30 32 L32 44',hair:'M10 30 Q8 8 24 8 Q40 8 38 30 M14 22 Q24 14 34 22',exit:'M20 8 H8 V40 H20 M18 24 H40 M32 16 L40 24 L32 32',globe:'M24 6 a18 18 0 1 0 0.1 0 M6 24 H42 M24 6 Q14 24 24 42 M24 6 Q34 24 24 42',close:'M12 12 L36 36 M36 12 L12 36',check:'M10 24 L20 34 L38 14',wider:'M6 24 H42 M12 18 L6 24 L12 30 M36 18 L42 24 L36 30',narrower:'M6 24 H18 M30 24 H42 M12 18 L18 24 L12 30 M36 18 L30 24 L36 30',shoe:'M6 30 Q6 20 14 18 L22 16 Q26 24 34 26 Q42 28 42 34 V38 H6Z M6 34 H42',redo:'M34 18 H18 Q8 18 8 28 Q8 38 18 38 H30 M34 18 l-8 -8 M34 18 l-8 8',photo:'M6 16 H14 L18 10 H30 L34 16 H42 V40 H6Z M24 20 a8 8 0 1 0 0.1 0',copy:'M16 16 H40 V42 H16Z M8 34 V6 H32',clip:'M14 10 H34 V42 H14Z M19 6 H29 V14 H19Z M19 24 H29 M19 32 H29',lock:'M14 22 H34 V42 H14Z M18 22 V15 Q18 8 24 8 Q30 8 30 15 V22',unlock:'M14 22 H34 V42 H14Z M18 22 V15 Q18 8 24 8 Q30 8 30 13',center:'M24 4 V44 M12 16 H36 V32 H12Z',shadow:'M24 6 a8 8 0 1 0 0.1 0 M24 22 V32 M6 40 Q24 32 42 40 Q24 47 6 40Z',eye:'M4 24 Q24 6 44 24 Q24 42 4 24Z M24 18 a6 6 0 1 0 0.1 0',eyeoff:'M4 24 Q24 6 44 24 Q24 42 4 24Z M8 8 L40 40',bend:'M8 40 Q8 8 40 8 M32 4 L40 8 L34 14',tail2:'M8 8 H40 V28 H8Z M14 28 L8 42 M34 28 L40 42'};
+const ICON={gear:'M24 17 a7 7 0 1 0 0.1 0 M20.5 5 H27.5 L29 11 L33.5 13.6 L39.5 11.8 L43 17.9 L38.5 22 V26 L43 30.1 L39.5 36.2 L33.5 34.4 L29 37 L27.5 43 H20.5 L19 37 L14.5 34.4 L8.5 36.2 L5 30.1 L9.5 26 V22 L5 17.9 L8.5 11.8 L14.5 13.6 L19 11Z',food:'M24 14 C16 8 8 12 8 24 C8 36 16 42 24 40 C32 42 40 36 40 24 C40 12 32 8 24 14Z M24 14 Q24 8 28 5',frame:'M6 14 V6 H14 M34 6 H42 V14 M42 34 V42 H34 M14 42 H6 V34 M24 14 a5 5 0 1 0 0.1 0 M16 34 Q16 24 24 24 Q32 24 32 34',font:'M10 40 L22 8 H26 L38 40 M15 28 H33',undo:'M14 18 H30 Q40 18 40 28 Q40 38 30 38 H18 M14 18 l8 -8 M14 18 l8 8',person:'M24 8 a7 7 0 1 0 0.1 0 M10 42 Q10 24 24 24 Q38 24 38 42',bubble:'M8 10 H40 V32 H22 L14 40 V32 H8Z',text:'M10 12 H38 M24 12 V40 M18 40 H30',image:'M6 10 H42 V38 H6Z M6 32 L18 22 L28 30 L34 24 L42 32 M32 16 a3 3 0 1 0 0.1 0',help:'M24 6 a18 18 0 1 0 0.1 0 M18 19 Q18 12 24 12 Q30 12 30 18 Q30 23 24 25 V29 M24 35 V36',star:'M24 6 L29 18 L42 19 L32 27 L35 40 L24 33 L13 40 L16 27 L6 19 L19 18Z',layers:'M24 8 L42 18 L24 28 L6 18Z M6 26 L24 36 L42 26 M6 34 L24 44 L42 34',trash:'M10 14 H38 M18 14 V8 H30 V14 M13 14 L15 42 H33 L35 14 M20 20 V36 M28 20 V36',flip:'M24 6 V42 M20 12 L8 36 H20Z M28 12 L40 36 H28Z',share:'M36 10 a5 5 0 1 0 0.1 0 M12 24 a5 5 0 1 0 0.1 0 M36 38 a5 5 0 1 0 0.1 0 M16 22 L32 13 M16 26 L32 35',save:'M8 8 H34 L40 14 V40 H8Z M14 8 V18 H32 V8 M14 40 V28 H34 V40',download:'M24 8 V32 M14 22 L24 32 L34 22 M8 40 H40',panels:'M6 6 H42 V42 H6Z M24 6 V42 M6 24 H24',face:'M24 6 a18 18 0 1 0 0.1 0 M17 19 v2 M31 19 v2 M15 29 Q24 38 33 29',pose:'M24 6 a4 4 0 1 0 0.1 0 M24 14 V28 M24 18 L12 12 M24 18 L36 24 M24 28 L16 42 M24 28 L34 40',palette:'M24 6 Q42 6 42 22 Q42 30 34 30 H30 Q26 30 28 36 Q30 42 24 42 Q6 42 6 24 Q6 6 24 6Z M16 18 a2 2 0 1 0 0.1 0 M24 13 a2 2 0 1 0 0.1 0 M32 18 a2 2 0 1 0 0.1 0',zoomin:'M20 6 a14 14 0 1 0 0.1 0 M30 30 L42 42 M14 20 H26 M20 14 V26',zoomout:'M20 6 a14 14 0 1 0 0.1 0 M30 30 L42 42 M14 20 H26',hat:'M8 32 H40 M14 32 Q14 12 24 12 Q34 12 34 32',plus:'M24 8 V40 M8 24 H40',back:'M30 8 L14 24 L30 40',up:'M24 40 V10 M12 22 L24 10 L36 22',down:'M24 8 V38 M12 26 L24 38 L36 26',rotate:'M38 24 A14 14 0 1 1 30 11 M30 4 V12 H38',hand:'M16 40 V20 Q16 16 20 16 Q24 16 24 20 V14 Q24 10 28 10 Q32 10 32 14 V22 Q36 20 38 24 V30 Q38 42 26 42 Z',paw:'M14 30 a6 6 0 1 0 0.1 0 M34 30 a6 6 0 1 0 0.1 0 M24 22 a6 6 0 1 0 0.1 0 M24 36 Q14 44 18 40 Q24 32 30 40 Q34 44 24 36',sound:'M8 18 H16 L28 8 V40 L16 30 H8Z M34 16 Q40 24 34 32',box:'M8 16 L24 8 L40 16 V34 L24 42 L8 34Z M8 16 L24 24 L40 16 M24 24 V42',body:'M24 6 a5 5 0 1 0 0.1 0 M16 18 H32 L30 32 H18Z M18 32 L16 44 M30 32 L32 44',hair:'M10 30 Q8 8 24 8 Q40 8 38 30 M14 22 Q24 14 34 22',exit:'M20 8 H8 V40 H20 M18 24 H40 M32 16 L40 24 L32 32',globe:'M24 6 a18 18 0 1 0 0.1 0 M6 24 H42 M24 6 Q14 24 24 42 M24 6 Q34 24 24 42',close:'M12 12 L36 36 M36 12 L12 36',check:'M10 24 L20 34 L38 14',wider:'M6 24 H42 M12 18 L6 24 L12 30 M36 18 L42 24 L36 30',narrower:'M6 24 H18 M30 24 H42 M12 18 L18 24 L12 30 M36 18 L30 24 L36 30',shoe:'M6 30 Q6 20 14 18 L22 16 Q26 24 34 26 Q42 28 42 34 V38 H6Z M6 34 H42',redo:'M34 18 H18 Q8 18 8 28 Q8 38 18 38 H30 M34 18 l-8 -8 M34 18 l-8 8',photo:'M6 16 H14 L18 10 H30 L34 16 H42 V40 H6Z M24 20 a8 8 0 1 0 0.1 0',copy:'M16 16 H40 V42 H16Z M8 34 V6 H32',clip:'M14 10 H34 V42 H14Z M19 6 H29 V14 H19Z M19 24 H29 M19 32 H29',lock:'M14 22 H34 V42 H14Z M18 22 V15 Q18 8 24 8 Q30 8 30 15 V22',unlock:'M14 22 H34 V42 H14Z M18 22 V15 Q18 8 24 8 Q30 8 30 13',center:'M24 4 V44 M12 16 H36 V32 H12Z',shadow:'M24 6 a8 8 0 1 0 0.1 0 M24 22 V32 M6 40 Q24 32 42 40 Q24 47 6 40Z',eye:'M4 24 Q24 6 44 24 Q24 42 4 24Z M24 18 a6 6 0 1 0 0.1 0',eyeoff:'M4 24 Q24 6 44 24 Q24 42 4 24Z M8 8 L40 40',bend:'M8 40 Q8 8 40 8 M32 4 L40 8 L34 14',tail2:'M8 8 H40 V28 H8Z M14 28 L8 42 M34 28 L40 42'};
 const ic=k=>`<svg viewBox="0 0 48 48" class="ic"><path d="${ICON[k]||''}"/></svg>`;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -89,12 +89,30 @@ const XDEFS='<filter id="cmBlur" x="-5%" y="-5%" width="110%" height="110%"><feG
  '<filter id="cmSepia"><feColorMatrix type="matrix" values=".393 .769 .189 0 0 .349 .686 .168 0 0 .272 .534 .131 0 0 0 0 0 1 0"/></filter>'+
  '<filter id="cmBw"><feColorMatrix type="saturate" values="0"/></filter>'+
  '<radialGradient id="cmVig" cx=".5" cy=".5" r=".72"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></radialGradient>'+
+ '<radialGradient id="cmSh3"><stop offset="0" stop-color="#190c28" stop-opacity=".55"/><stop offset=".6" stop-color="#190c28" stop-opacity=".28"/><stop offset="1" stop-color="#190c28" stop-opacity="0"/></radialGradient>'+
  '<pattern id="cmDots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3.2" fill="#1b1b1b"/></pattern>';
 const IMG={};
 function imgData(id){if(!(id in IMG))IMG[id]=store.get('comics.img.'+id,'');return IMG[id];}
+/* drawing style of a comic: p.art===2 -> new look (1.8), comics made earlier keep the classic look until switched */
+/* p.art===3 -> 3D look: ready-made pictures (3d.js); chosen when a comic is created, never switched later */
+let curArt=1;
+const artOf=p=>p&&(p.art===2||p.art===3)?p.art:1;
+function setArt(v){curArt=v===2||v===3?v:1;CE.ART.v=curArt===1?1:2;}
+const isNew=()=>CE.ART.v===2;
+const is3=()=>curArt===3;
+function withArt(v,fn){const o=curArt;setArt(v);try{return fn();}finally{setArt(o);}}
+const newArt=()=>{const v=store.get('comics.nart',2);return v===1||v===3?v:2;}; // style for the next new comic
+/* 3D background "3:name:shift" -> place of the picture inside the panel */
+function bg3(bg,w,h){const [,k,x]=bg.split(':'),z=C3.size('bg_'+k);if(!z)return null;const f=Math.max(w/z[0],h/z[1]),dw=z[0]*f,dh=z[1]*f,v=x===undefined||x===''?.5:+x;return {key:'bg_'+k,k,v,x:-(dw-w)*v,y:h-dh,w:dw,h:dh,free:dw-w};}
+const shR3=it=>(it.t==='h3'?(it.p==='lie'?C3.size(C3.key(it))[0]*.42:['karima','rahim','nigora','fazyl'].includes(it.n)?125:95):C3.size(C3.key(it))[0]*.42)*it.s;
+const bgOf=k=>(isNew()?CE.BG2:CE.BG)[k];
+const propBody=k=>isNew()?CE.vol('p:'+k,CE.PROPS[k][1]):CE.PROPS[k][1];
+const animalBody=k=>isNew()?CE.vol('a:'+k,CE.ANIMALS[k][1]):CE.ANIMALS[k][1];
+const foodBody=(k,f,a)=>isNew()?CE.vol('f:'+k+':'+f+':'+a,CE.food(k,f,a)):CE.food(k,f,a);
 function bgSvg(bg,w,h){
  if(!bg||bg.charAt(0)==='#') return `<rect width="${w}" height="${h}" fill="${bg||'#fdfefe'}"/>`;
  if(bg.indexOf('img:')===0){const d=imgData(bg.slice(4));return d?`<image href="${d}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>`:`<rect width="${w}" height="${h}" fill="#fdfefe"/>`;}
+ if(bg.indexOf('3:')===0){const b=bg3(bg,w,h);return b?`<rect width="${w}" height="${h}" fill="#e8eef2"/>`+C3.img(b.key,`class="bg3" transform="translate(${f1(b.x)} ${f1(b.y)}) scale(${(b.w/C3.size(b.key)[0]).toFixed(4)})"`):`<rect width="${w}" height="${h}" fill="#fdfefe"/>`;}
  if(bg.indexOf('wf:')===0){ // plain wall / floor backgrounds: wf:wall:floor:stripes
   const [,wl,fl,st]=bg.split(':'),fy=fl==='-'?h:h*0.72;let s=`<rect width="${w}" height="${h}" fill="${wl}"/>`;
   if(st==='s') for(let x=0;x<w;x+=46) s+=`<rect x="${x}" width="20" height="${f1(fy)}" fill="#fff" opacity=".2"/>`;
@@ -102,13 +120,13 @@ function bgSvg(bg,w,h){
    if(wl!==fl) s+=`<rect y="${f1(fy-12)}" width="${w}" height="14" fill="#fff" stroke="#1b1b1b" stroke-width="3"/>`;}
   return s;
  }
- const b=CE.BG[bg]; if(!b) return `<rect width="${w}" height="${h}" fill="#fdfefe"/>`;
+ const b=bgOf(bg); if(!b) return `<rect width="${w}" height="${h}" fill="#fdfefe"/>`;
  return `<svg width="${w}" height="${h}" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMax slice">${b.s}</svg>`;
 }
 function fxUnder(fx,w,h){
  const cx=w/2,cy=h*0.45,R=Math.hypot(w,h);let s='';
  if(fx==='speed'){const r0=Math.min(w,h)*0.3;for(let i=0;i<44;i++){const a=i/44*Math.PI*2+(i%3)*0.02,da=0.018+(i%4)*0.006,r1=r0*(0.85+(i*37%10)/25);
-  s+=`<path d="M${f1(cx+r1*Math.cos(a))} ${f1(cy+r1*Math.sin(a))} L${f1(cx+R*Math.cos(a-da))} ${f1(cy+R*Math.sin(a-da))} L${f1(cx+R*Math.cos(a+da))} ${f1(cy+R*Math.sin(a+da))}Z" fill="#1b1b1b" opacity=".55"/>`;}}
+  s+=`<path d="M${f1(cx+r1*Math.cos(a))} ${f1(cy+r1*Math.sin(a))} L${f1(cx+R*Math.cos(a-da))} ${f1(cy+R*Math.sin(a-da))} L${f1(cx+R*Math.cos(a+da))} ${f1(cy+R*Math.sin(a+da))}Z" fill="${is3()?'#fff':'#1b1b1b'}" opacity=".55"/>`;}}
  if(fx==='flash'){let p='';for(let i=0;i<32;i++){const a=i/32*Math.PI*2,r=i%2?Math.min(w,h)*0.3:R*0.75;p+=`${f1(cx+r*Math.cos(a))},${f1(cy+r*Math.sin(a))} `;}
   s+=`<polygon points="${p}" fill="#fff3a8" opacity=".92"/><ellipse cx="${f1(cx)}" cy="${f1(cy)}" rx="${f1(Math.min(w,h)*0.32)}" ry="${f1(Math.min(w,h)*0.32)}" fill="#fffde8"/>`;}
  return s;
@@ -177,16 +195,23 @@ function imgShape(it,W,H){const sh=it.shape||'rect';
  if(sh==='circle') return `<circle cx="0" cy="0" r="${f1(Math.min(W,H)/2)}"/>`;
  if(sh==='oval') return `<ellipse cx="0" cy="0" rx="${f1(W/2)}" ry="${f1(H/2)}"/>`;
  return `<rect x="${f1(-W/2)}" y="${f1(-H/2)}" width="${f1(W)}" height="${f1(H)}" rx="${sh==='round'?28:0}"/>`;}
+let rasterOut=null; // set while a picture file is being drawn: the light on a character is then painted on canvas
 function itemSvg(it){
  if(it.t==='char'){
   const p=Object.assign({},CE.POSES[it.pose]||CE.POSES.stand); if(it.face) p.face=it.face;
   const o={}; if(it.fx) o.fx=it.fx; if(it.prop){o.propF=it.prop;p.hF='hold';} else if(it.prop===false&&p.hF==='hold'){p.propF=null;p.hF='fist';} if(it.ps) o.propS=it.ps; if(it.seat) o.noSeat=1; if(it.hf) o.hflip=1; if(it.ht) o.hrAdd=it.ht; if(it.sw) o.swap=1;
   const sh=(it.sh!==false&&!it.seat&&(!it.frame||it.frame==='full')&&NOSHADOW.indexOf(it.pose)<0)?shadow(it.x,it.y-4,105*it.s):'';
-  return sh+`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-300 -900)">${CE.figure(p,it.cfg,o)}</g>`;
+  const body=`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-300 -900)">${CE.figure(p,it.cfg,o)}</g>`;
+  if(!isNew()) return sh+body;
+  if(rasterOut){rasterOut.shadow=sh;rasterOut.cel=CE.celSize(it.s);return body;}
+  return sh+`<g filter="url(#cel${CE.celSize(it.s)})">${body}</g>`;
  }
- if(it.t==='prop'){const pr=CE.PROPS[it.k];if(!pr)return '';const body=it.color?pr[1].split('#e74c3d').join(it.color):pr[1];return `<g transform="translate(${it.x} ${it.y}) rotate(${it.r||0}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-100 -100)">${body}</g>`;}
- if(it.t==='animal'){const an=CE.ANIMALS[it.k];if(!an)return '';return (it.sh!==false?shadow(it.x,it.y-3,115*it.s):'')+`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-150 -225)">${an[1]}</g>`;}
- if(it.t==='food') return (it.sh!==false?shadow(it.x,it.y-3,90*it.s):'')+`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-150 -292)">${CE.food(it.k,it.face,it.arms)}</g>`;
+ if(it.t==='prop'){if(!CE.PROPS[it.k])return '';const pb=propBody(it.k),body=it.color?pb.split('#e74c3d').join(it.color):pb;return `<g transform="translate(${it.x} ${it.y}) rotate(${it.r||0}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-100 -100)">${body}</g>`;}
+ if(it.t==='animal'){const an=CE.ANIMALS[it.k];if(!an)return '';return (it.sh!==false?shadow(it.x,it.y-3,115*it.s):'')+`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-150 -225)">${animalBody(it.k)}</g>`;}
+ if(it.t==='food') return (it.sh!==false?shadow(it.x,it.y-3,90*it.s):'')+`<g transform="translate(${it.x} ${it.y}) scale(${it.flip?-it.s:it.s} ${it.s}) translate(-150 -292)">${foodBody(it.k,it.face,it.arms)}</g>`;
+ if(it.t==='h3'||it.t==='p3'){const z=C3.size(C3.key(it));if(!z)return '';const r=shR3(it);
+  return (it.sh!==false?`<ellipse cx="${f1(it.x)}" cy="${f1(it.y-3)}" rx="${f1(r)}" ry="${f1(r*.2)}" fill="url(#cmSh3)"/>`:'')+
+   `<g transform="translate(${f1(it.x)} ${f1(it.y)}) scale(${it.flip?-it.s:it.s} ${it.s}) rotate(${it.flip?-(it.r||0):it.r||0} ${f1(z[0]/2-z[2])} ${f1(z[1]/2-z[3])}) translate(${-z[2]} ${-z[3]})">${C3.img(C3.key(it))}</g>`;}
  if(it.t==='sfx') return sfxSvg(it);
  if(it.t==='bub') return bubbleSvg(it);
  if(it.t==='img'){const d=imgData(it.k);if(!d)return '';const W=300,H=300/(it.ar||1),el=imgShape(it,W,H),cid='ci'+it.id+'_'+(++PSEQ);
@@ -219,7 +244,7 @@ function shapeEl(x,y,w,h,sh,r){
 }
 function pageSvg(page,forExport){
  const R=effRects(page),st=pstyle(page),q='pc'+(++PSEQ)+'_';
- let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${PAGE_W} ${PAGE_H}" width="${PAGE_W}" height="${PAGE_H}">${forExport?CE.DEFS+XDEFS:''}<rect width="${PAGE_W}" height="${PAGE_H}" fill="${page.paper||'#ffffff'}"/>`;
+ let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${PAGE_W} ${PAGE_H}" width="${PAGE_W}" height="${PAGE_H}">${forExport?CE.DEFS+'<defs>'+XDEFS+'</defs>':''}<rect width="${PAGE_W}" height="${PAGE_H}" fill="${page.paper||'#ffffff'}"/>`;
  R.forEach(([x,y,w,h],i)=>{const pn=page.panels[i];if(!pn)return;const sh=pn.shape||'rect';
   s+=`<clipPath id="${q}${i}">${shapeEl(x,y,w,h,sh,st.r)}</clipPath><g clip-path="url(#${q}${i})"><g transform="translate(${f1(x)} ${f1(y)})">${panelInner(pn,w,h,false)}</g></g>`;
   if(sh!=='none'&&st.bw>0) s+=shapeEl(x,y,w,h,sh,st.r).replace('/>',` fill="none" stroke="${st.bc}" stroke-width="${st.bw}" stroke-linejoin="round"/>`);
@@ -240,10 +265,10 @@ function saveProject(silent){
  makeThumb(p);
 }
 let thumbT=0;
-function makeThumb(p){clearTimeout(thumbT);thumbT=setTimeout(()=>{renderPng(p.pages[0],200).then(d=>{const th=store.get('comics.thumbs',{});th[p.id]=d;store.set('comics.thumbs',th);}).catch(()=>{});},1500);}
+function makeThumb(p){clearTimeout(thumbT);thumbT=setTimeout(()=>{renderPng(p.pages[0],200,artOf(p)).then(d=>{const th=store.get('comics.thumbs',{});th[p.id]=d;store.set('comics.thumbs',th);}).catch(()=>{});},1500);}
 function newPage(layout){return {layout,panels:LAYOUTS[layout].map(()=>({bg:'#fdfefe',items:[]}))};}
-function newProject(layout,title){return {id:uid()+Date.now().toString(36),title:title||t('untitled'),updated:Date.now(),pages:[newPage(layout)]};}
-function openProject(p){S.proj=p;S.pg=0;S.pi=0;S.sel=null;S.undo=[];S.redo=[];S.resize=false;}
+function newProject(layout,title){return {id:uid()+Date.now().toString(36),title:title||t('untitled'),updated:Date.now(),art:newArt(),pages:[newPage(layout)]};}
+function openProject(p){setArt(artOf(p));S.proj=p;S.pg=0;S.pi=0;S.sel=null;S.undo=[];S.redo=[];S.resize=false;}
 function imgIds(p){const ids=[];p.pages.forEach(page=>page.panels.forEach(pn=>{if(pn.bg&&pn.bg.indexOf('img:')===0)ids.push(pn.bg.slice(4));pn.items.forEach(it=>{if(it.t==='img')ids.push(it.k);});}));return ids;}
 function deleteProject(id){
  const all=projects(),p=all.find(x=>x.id===id),rest=all.filter(x=>x.id!==id);
@@ -271,20 +296,76 @@ function pickImage(cb){
 }
 
 /* ---------- export: PNG / JPG / PDF (all pages) / story 9:16 ---------- */
-function renderCanvas(page,width){
- if(document.fonts&&!renderCanvas.f){renderCanvas.f=1;return document.fonts.load('40px Pangolin','АбвAbc').catch(()=>{}).then(()=>renderCanvas(page,width));}
- const svg=pageSvg(page,true), c=document.createElement('canvas');c.width=width;c.height=Math.round(width*PAGE_H/PAGE_W);
- const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
- if(window.Canvg){ // draw with JS renderer: identical result on every phone (WebView SVG-to-image is unreliable)
-  const v=window.Canvg.fromString(x,svg,{ignoreAnimation:true,ignoreMouse:true,ignoreClear:true});
-  v.resize(c.width,c.height,'xMidYMid meet');
-  return v.render().then(()=>c);
- }
- return new Promise((res,rej)=>{const img=new Image();
-  img.onload=()=>{try{x.drawImage(img,0,0,c.width,c.height);res(c);}catch(e){rej(e);}};
-  img.onerror=rej; img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);});
+const newCanvas=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c;};
+function drawSvg(c,svg,fit){ // fit: stretch the picture to the canvas (this also clears the canvas)
+ // draw with the JS renderer: identical result on every phone (WebView SVG-to-image is unreliable)
+ const x=c.getContext('2d'),W=c.width,H=c.height;
+ svg=svg.replace(/<mask id="viewboxMask">[\s\S]*?<\/mask>/g,'').replace(/ mask="url\(#viewboxMask\)"/g,''); // full-size mask of the head picture: useless, and at small sizes it cut the face off
+ if(window.Canvg){const v=window.Canvg.fromString(x,svg,{ignoreAnimation:true,ignoreMouse:true,ignoreClear:true,ignoreDimensions:true});if(fit)v.resize(W,H,'xMidYMid meet');return v.render().then(()=>{if(c.width!==W||c.height!==H)throw new Error('size');return c;});}
+ return new Promise((res,rej)=>{const img=new Image();img.onload=()=>{try{x.drawImage(img,0,0,W,H);res(c);}catch(e){rej(e);}};img.onerror=rej;img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);});
 }
-function renderPng(page,width){return renderCanvas(page,width).then(c=>c.toDataURL('image/png'));}
+/* same light as the on-screen "cel" filter: shadow on the right/bottom edge, warm light on the left/top edge */
+function celPaint(dst,ch,d){
+ const t=newCanvas(ch.width,ch.height),x=t.getContext('2d'),out=dst.getContext('2d');out.drawImage(ch,0,0);
+ // keep: where the layer starts (0 = whole figure); cut: the figure shifted by this vector is removed
+ const pass=(kx,ky,cx,cy,col,al)=>{const op=(m,X,Y)=>{x.globalCompositeOperation=m;x.drawImage(ch,X,Y);};
+  x.globalCompositeOperation='source-over';x.clearRect(0,0,t.width,t.height);op('source-over',kx,ky);op('destination-out',cx,cy);if(kx||ky)op('destination-in',0,0);
+  x.globalCompositeOperation='source-in';x.fillStyle=col;x.fillRect(0,0,t.width,t.height);out.globalAlpha=al;out.drawImage(t,0,0);out.globalAlpha=1;};
+ pass(0,0,-d,-d*.55,'#3a1450',.30);pass(d*.5,d*.32,d*1.25,d*.8,'#fff3c4',.26);t.width=t.height=1;
+}
+const LIN=Array.from({length:256},(_,i)=>{const v=i/255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4);}),SRG=Array.from({length:1025},(_,i)=>{const v=i/1024;return Math.round(255*(v<=.0031308?v*12.92:1.055*Math.pow(v,1/2.4)-.055));});
+function tint(c,flt){ // sepia / black-and-white, same maths as the on-screen filters
+ const x=c.getContext('2d'),im=x.getImageData(0,0,c.width,c.height),d=im.data,o=v=>SRG[v>=1?1024:(v*1024+.5)|0];
+ for(let i=0;i<d.length;i+=4){const r=LIN[d[i]],g=LIN[d[i+1]],b=LIN[d[i+2]];if(flt==='bw'){d[i]=d[i+1]=d[i+2]=o(.2126*r+.7152*g+.0722*b);}else{d[i]=o(.393*r+.769*g+.189*b);d[i+1]=o(.349*r+.686*g+.168*b);d[i+2]=o(.272*r+.534*g+.131*b);}}
+ x.putImageData(im,0,0);}
+/* a panel as a list of layers: svg text, or a character with its own light */
+function panelLayers(panel,w,h){
+ const L=[],b3=panel.bg&&panel.bg.indexOf('3:')===0?bg3(panel.bg,w,h):null;let s=b3?'':bgSvg(panel.bg,w,h);const push=()=>{if(s){L.push({svg:s});s='';}};
+ if(b3) L.push({bg3:b3,blur:panel.blur});
+ else if(panel.blur) s=`<g filter="url(#cmBlur)"><rect width="${w}" height="${h}" fill="none"/>${s}</g>`;
+ s+=fxUnder(panel.fx,w,h);
+ panel.items.forEach(it=>{if(it.hid)return;
+  if(it.t==='h3'||it.t==='p3'){push();L.push({it3:it});return;}
+  if(it.t!=='char'){s+=itemSvg(it);return;}
+  rasterOut={};let body;try{body=itemSvg(it);}finally{L.ro=rasterOut;rasterOut=null;}
+  s+=L.ro.shadow;push();L.push({svg:body,cel:L.ro.cel});});
+ s+=fxOver(panel.fx,w,h);push();return L;
+}
+/* 3D pictures go to the file straight through canvas, without the svg renderer */
+function draw3(pc,l,k){const x=pc.getContext('2d'),b=l.bg3,it=l.it3;
+ return C3.load(b?b.key:C3.key(it)).then(C3.image).then(im=>{x.save();x.imageSmoothingQuality='high';
+  if(b){if(l.blur){const c=newCanvas(pc.width/(7*k),pc.height/(7*k)),y=c.getContext('2d'),q=c.width/pc.width*k;y.imageSmoothingQuality='high';y.drawImage(im,b.x*q,b.y*q,b.w*q,b.h*q);x.drawImage(c,0,0,pc.width,pc.height);}
+   else x.drawImage(im,b.x*k,b.y*k,b.w*k,b.h*k);}
+  else{const z=C3.size(C3.key(it)),r=shR3(it);x.scale(k,k);
+   if(it.sh!==false){const g=x.createRadialGradient(0,0,0,0,0,1);[[0,.55],[.6,.28],[1,0]].forEach(([o,a])=>g.addColorStop(o,`rgba(25,12,40,${a})`));x.save();x.translate(it.x,it.y-3);x.scale(r,r*.2);x.fillStyle=g;x.beginPath();x.arc(0,0,1,0,7);x.fill();x.restore();}
+   x.translate(it.x,it.y);x.scale(it.flip?-it.s:it.s,it.s);if(it.r){const cx=z[0]/2-z[2],cy=z[1]/2-z[3];x.translate(cx,cy);x.rotate((it.flip?-it.r:it.r)*Math.PI/180);x.translate(-cx,-cy);}
+   x.drawImage(im,-z[2],-z[3],z[0],z[1]);}
+  x.restore();});}
+function clipShape(x,X,Y,w,h,sh,r){x.beginPath();
+ if(sh==='circle') x.ellipse(X+w/2,Y+h/2,w/2,h/2,0,0,Math.PI*2);
+ else if(sh==='slantL'){x.moveTo(X+w*.12,Y);x.lineTo(X+w,Y);x.lineTo(X+w,Y+h);x.lineTo(X,Y+h);}
+ else if(sh==='slantR'){x.moveTo(X,Y);x.lineTo(X+w,Y);x.lineTo(X+w*.88,Y+h);x.lineTo(X,Y+h);}
+ else{const q=Math.min(sh==='round'?Math.min(w,h)*.1:r,w/2,h/2);x.moveTo(X+q,Y);x.arcTo(X+w,Y,X+w,Y+h,q);x.arcTo(X+w,Y+h,X,Y+h,q);x.arcTo(X,Y+h,X,Y,q);x.arcTo(X,Y,X+w,Y,q);}
+ x.closePath();x.clip();}
+function renderCanvas(page,width,art){
+ const av=art||artOf(S.proj);
+ if(document.fonts&&!renderCanvas.f){renderCanvas.f=1;return document.fonts.load('40px Pangolin','АбвAbc').catch(()=>{}).then(()=>renderCanvas(page,width,av));}
+ const c=newCanvas(width,width*PAGE_H/PAGE_W),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+ if(av===1) return drawSvg(c,withArt(1,()=>pageSvg(page,true)),true);
+ // new look: panel by panel, so that the light on characters is the same in the file as on the screen
+ const k=c.width/PAGE_W,st=pstyle(page),jobs=withArt(av,()=>effRects(page).map(([X,Y,w,h],i)=>page.panels[i]?{X,Y,w,h,pn:page.panels[i],L:panelLayers(page.panels[i],w,h)}:null).filter(Boolean));
+ const wrap=(j,s)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${j.w} ${j.h}" width="${Math.round(j.w*k)}" height="${Math.round(j.h*k)}">${CE.DEFS}<defs>${XDEFS}</defs>${s}</svg>`;
+ x.fillStyle=page.paper||'#ffffff';x.fillRect(0,0,c.width,c.height);let border='';
+ return jobs.reduce((pr,j)=>pr.then(()=>{
+  const pc=newCanvas(j.w*k,j.h*k),sh=j.pn.shape||'rect';
+  return j.L.reduce((q,l)=>q.then(()=>{if(l.bg3||l.it3) return draw3(pc,l,k);if(!l.cel) return drawSvg(pc,wrap(j,l.svg));
+   const ch=newCanvas(pc.width,pc.height);return drawSvg(ch,wrap(j,l.svg)).then(()=>{celPaint(pc,ch,l.cel*k);ch.width=ch.height=1;});}),Promise.resolve()).then(()=>{
+   if(j.pn.flt) tint(pc,j.pn.flt);
+   x.save();clipShape(x,j.X*k,j.Y*k,j.w*k,j.h*k,sh,st.r*k);x.drawImage(pc,j.X*k,j.Y*k,j.w*k,j.h*k);x.restore();pc.width=pc.height=1;
+   if(sh!=='none'&&st.bw>0) border+=shapeEl(j.X,j.Y,j.w,j.h,sh,st.r).replace('/>',` fill="none" stroke="${st.bc}" stroke-width="${st.bw}" stroke-linejoin="round"/>`);
+  });}),Promise.resolve()).then(()=>border?drawSvg(c,`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${PAGE_W} ${PAGE_H}" width="${c.width}" height="${c.height}">${border}</svg>`):c);
+}
+function renderPng(page,width,art){return renderCanvas(page,width,art).then(c=>c.toDataURL('image/png'));}
 function makePdf(imgs){ // imgs: [{b64 (jpeg), w, h}] -> one A4 page per image
  const PW=595.28,PH=841.89,M=18,objs=['<< /Type /Catalog /Pages 2 0 R >>',''],kids=[];
  imgs.forEach(im=>{const raw=atob(im.b64),k=Math.min((PW-2*M)/im.w,(PH-2*M)/im.h),dw=im.w*k,dh=im.h*k,dx=(PW-dw)/2,dy=(PH-dh)/2,n=objs.length+1;
@@ -304,14 +385,14 @@ function storyCanvas(src){ // 1080x1920 picture for Telegram / Instagram stories
  const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d');
  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#fde68a');g.addColorStop(1,'#f4b63f');x.fillStyle=g;x.fillRect(0,0,1080,1920);
  x.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<40;i++){x.beginPath();x.arc((i*263)%1080,(i*471)%1920,8+(i%5)*4,0,7);x.fill();}
- const k=Math.min(960/src.width,1580/src.height),w=src.width*k,h=src.height*k,X=(1080-w)/2,Y=(1790-h)/2;
+ const k=Math.min(960/src.width,1580/src.height),w=src.width*k,h=src.height*k,X=(1080-w)/2,Y=((PREM.active?1920:1790)-h)/2;
  x.fillStyle='rgba(0,0,0,.25)';x.fillRect(X+4,Y+18,w+16,h+16);x.fillStyle='#1b1b1b';x.fillRect(X-8,Y-8,w+16,h+16);x.drawImage(src,X,Y,w,h);
- x.textAlign='center';x.fillStyle='#1b1b1b';x.font="44px Pangolin, 'Comic Sans MS', sans-serif";x.fillText('✏️ '+t('madeWith'),540,1862);
+ if(!PREM.active){x.textAlign='center';x.fillStyle='#1b1b1b';x.font="44px Pangolin, 'Comic Sans MS', sans-serif";x.fillText('✏️ '+t('madeWith'),540,1862);}
  return c;
 }
 const FMT={png:{mime:'image/png',ext:'png'},jpg:{mime:'image/jpeg',ext:'jpg'},pdf:{mime:'application/pdf',ext:'pdf'},story:{mime:'image/png',ext:'png'}};
 function exportFile(fmt,share){
- Native.call('showInterstitial');toast(t('exporting'));
+ toast(t('exporting'));
  let job;
  if(fmt==='pdf') job=S.proj.pages.reduce((pr,page)=>pr.then(a=>renderCanvas(page,1654).then(c=>{a.push({b64:c.toDataURL('image/jpeg',0.9).split(',')[1],w:c.width,h:c.height});return a;})),Promise.resolve([])).then(makePdf);
  else if(fmt==='story') job=renderCanvas(pg(),1100).then(c=>storyCanvas(c).toDataURL('image/png').split(',')[1]);
@@ -335,35 +416,62 @@ function exportPng(share){pickFormat(share);}
 function show(id){$$('.screen').forEach(s=>s.classList.toggle('on',s.id===id));S.screen=id;}
 function setLang(l){S.lang=l;store.set('comics.lang',l);document.documentElement.lang=l;renderHome();show('home');}
 function renderLang(){
- $('#lang').innerHTML=`<div class="center"><div class="logo">${ic('bubble')}</div><h1>Comic Maker</h1><p>${['Выберите язык','Choose language','Tilni tanlang'].join(' · ')}</p>
- <button class="big" data-l="ru">Русский</button><button class="big" data-l="uz">O‘zbekcha</button><button class="big" data-l="en">English</button></div>`;
+ $('#lang').innerHTML=`<div class="hbg"></div><div class="center hm"><h1>Comic Maker</h1><div class="team"><img src="ui/team.webp" alt=""></div><div class="langs"><p>${['Выберите язык','Choose language','Tilni tanlang'].join(' · ')}</p>
+ <button class="big" data-l="ru">Русский</button><button class="big" data-l="uz">O‘zbekcha</button><button class="big" data-l="en">English</button></div></div>`;
  $$('#lang [data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 }
 
-/* ---------- link to the ARESTI Labs website ---------- */
-function promoHtml(){
- return `<div class="promo"><div class="promo-t">${t('moreGames')}</div><div class="promo-row"><button class="promo-chip" id="bSite"><span>🌐</span>${t('allApps')}</button></div></div>`;
+/* ---------- link to the ARESTI Labs site ---------- */
+function promoHtml(){ // only the ARESTI Labs site, without a list of apps
+ return `<div class="promo"><div class="promo-t">${t('moreGames')}</div><div class="promo-row"><button class="promo-chip" id="bSite"><span>🌐</span>arestilabs.com</button></div></div>`;
 }
+const openLink=(m,u)=>{if(!Native.call(m,'')) window.open(u,'_blank','noopener');};
 function renderHome(){
  const th=dailyTheme();
- $('#home').innerHTML=`<div class="center"><div class="logo">${ic('bubble')}</div><h1>${t('app')}</h1>
+ $('#home').innerHTML=`<div class="hbg"></div><div class="center hm"><h1>${t('app')}</h1><div class="team"><img src="ui/team.webp" alt=""></div>
  <div class="daycard"><div class="dayt">${ic('star')}${t('dayTheme')}</div><div class="dayq">${esc(th)}</div><button class="big primary" id="bDay">${t('dayGo')}</button></div>
  <button class="big primary" id="bNew">${ic('plus')}${t('newComic')}</button>
  <button class="big" id="bMy">${ic('panels')}${t('myComics')}</button>
- <button class="big" id="bLang">${ic('globe')}${t('language')}</button>
- <button class="big" id="bTheme">${ic('palette')}${t('uiTheme')}</button>
- <button class="big" id="bHelp">${ic('help')}${t('help')}</button>
- <button class="big" id="bOrient">${ic('rotate')}${t('orient')}: ${t('or_'+orient())}</button>
+ <div class="hgrid${PREM.on&&!PREM.active?'':' one'}"><button class="big" id="bSet">${ic('gear')}<span>${t('settings')}</span></button>
+ ${PREM.on&&!PREM.active?`<button class="big prem" id="bPrem">${ic('star')}<span>${t('premium')}</span></button>`:''}</div>
  ${promoHtml()}</div>`;
- const bs=$('#bSite');if(bs)bs.onclick=()=>Native.call('openSite','');
- $('#bNew').onclick=()=>renderLayouts('new'); $('#bMy').onclick=renderMy; $('#bLang').onclick=()=>{renderLang();show('lang');};
+ $('#bSite').onclick=()=>openLink('openSite','https://arestilabs.com');
+ $('#bNew').onclick=()=>renderLayouts('new'); $('#bMy').onclick=renderMy;
  $('#bDay').onclick=()=>renderLayouts('new',th);
- $('#bTheme').onclick=pickUiTheme;$('#bHelp').onclick=showHelp;
- $('#bOrient').onclick=()=>{const o=['portrait','landscape','auto'],n=o[(o.indexOf(orient())+1)%3];store.set('comics.orient',n);applyOrient();renderHome();};
+ $('#bSet').onclick=showSettings;if($('#bPrem'))$('#bPrem').onclick=showPremium;
+}
+/* ---------- Premium: a one-time purchase (Store.swift puts window.NATIVE_INFO); without the native side nothing about it is shown ---------- */
+const PREM={on:false,active:false,price:'',version:''};
+function readPrem(){const i=window.NATIVE_INFO;if(i)Object.assign(PREM,i,{on:true});}
+function openPanel(kind,title,body){const el=$('#sheet');el.dataset.k=kind;
+ el.innerHTML=`<div class="sheetbox"><div class="sheethead"><span>${title}</span><button class="tb" id="shClose">${ic('close')}</button></div><div class="setbox">${body}</div></div>`;
+ el.classList.add('on');$('#shClose').onclick=closePanel;el.onclick=e=>{if(e.target===el)closePanel();};}
+function closePanel(){const el=$('#sheet');delete el.dataset.k;el.classList.remove('on');el.innerHTML='';}
+function showSettings(){
+ const row=(id,i,name,val)=>`<button class="setrow" id="${id}">${i}<b>${name}</b><span>${val||''}</span></button>`,cur=store.get('comics.theme','sun');
+ openPanel('set',t('settings'),
+  (PREM.on?`<button class="setrow prem" id="sPrem">${ic('star')}<b>${t('premium')}</b><span>${PREM.active?t('premOn'):esc(PREM.price)}</span></button>`:'')
+  +row('sLang',ic('globe'),t('language'),{ru:'Русский',uz:'O‘zbekcha',en:'English'}[S.lang])
+  +row('sTheme',ic('palette'),t('uiTheme'),t('th_'+(UI_THEMES[cur]?cur:'sun')))
+  +row('sOrient',ic('rotate'),t('orient'),t('or_'+orient()))
+  +row('sHelp',ic('help'),t('help'))
+  +row('sPriv',ic('lock'),t('privacy'))
+  +(PREM.version?`<div class="setver">${t('app')} ${esc(PREM.version)}</div>`:''));
+ if($('#sPrem'))$('#sPrem').onclick=showPremium;
+ $('#sLang').onclick=()=>{closePanel();renderLang();show('lang');};
+ $('#sTheme').onclick=()=>{closePanel();pickUiTheme();};
+ $('#sOrient').onclick=()=>{const o=['portrait','landscape','auto'];store.set('comics.orient',o[(o.indexOf(orient())+1)%3]);applyOrient();showSettings();};
+ $('#sHelp').onclick=()=>{closePanel();showHelp();};
+ $('#sPriv').onclick=()=>openLink('openPrivacy','https://arestilabs.com/privacy');
+}
+function showPremium(){
+ openPanel('prem','⭐ '+t('premium'),`<ul class="premlist"><li>${t('prem1')}</li><li>${t('prem2')}</li><li>${t('prem3')}</li></ul>`
+  +(PREM.active?`<div class="premon">✅ ${t('premOn')}</div>`:`<button class="big primary" id="pBuy">${t('premBuy')}${PREM.price?' · '+esc(PREM.price):''}</button><button class="big" id="pRes">${t('premRestore')}</button><p class="premnote">${t('premNote')}</p>`));
+ if($('#pBuy')){$('#pBuy').onclick=()=>Native.call('buyPremium');$('#pRes').onclick=()=>Native.call('restorePremium');}
 }
 const UI_THEMES={sun:['#fffdf6','#f4d03f','#2e86c1','#fff4c9'],sky:['#f4f9ff','#7fc8f8','#1f6fb2','#dcefff'],mint:['#f3fff8','#7ee0a8','#16a085','#d9f7e6'],rose:['#fff6f8','#f8a5c2','#c2185b','#ffe0ea'],lavender:['#f9f6ff','#c3aef5','#6c3fc5','#ece4ff'],orange:['#fff8f1','#ffad5c','#d35400','#ffe6cc'],stone:['#f6f6f4','#b8c2cc','#34495e','#e6e9ec']};
 function applyUiTheme(){const v=UI_THEMES[store.get('comics.theme','sun')]||UI_THEMES.sun,r=document.documentElement.style;['--paper','--accent','--accent2','--bar'].forEach((k,i)=>r.setProperty(k,v[i]));}
-const HELP={"ru": [["🎬", "Новый комикс", "Нажмите «Новый комикс» и выберите раскладку кадров или готовую историю. Готовые истории можно только смотреть: нажмите «Сделать свой комикс», введите название — и получите свою копию для редактирования."], ["🖼️", "Кадр", "Нажмите на кадр, чтобы открыть его. Кнопка «+» добавляет персонажа, пузырь с текстом, предмет, животное, еду, звук или своё фото. В меню кадра — фон, эффекты, форма и копирование кадра."], ["🧍", "Персонажи", "Перетаскивайте героя пальцем, меняйте размер и поворот. Выделите героя — в меню появятся поза, лицо, одежда, головной убор, обувь, телосложение, рост, поворот головы, тень и отражение."], ["💬", "Пузыри и текст", "Добавьте пузырь (речь, мысль, крик, шёпот, плашка автора) и впишите текст. Хвостик тянется к герою. Слово между звёздочками *так* будет выделено. Можно добавить второй хвост и изогнуть его."], ["📚", "Страницы", "Внизу переключаются страницы: можно добавить обложку, новую страницу, удалить лишнюю. Границы кадров можно тянуть, чтобы менять их размер."], ["🧩", "Удобства", "Слои и выравнивание, блокировка элемента, копирование и вставка. Кнопки «Отменить» и «Повторить». Комикс сохраняется автоматически."], ["📤", "Сохранить и поделиться", "Сохраните страницу в PNG или JPG, весь комикс — в PDF, или сделайте картинку для сторис 9:16 и поделитесь ею."], ["⭐", "Ещё", "«Тема дня» подскажет идею для истории. В «Цветовой теме» можно выбрать оформление приложения, а также сменить язык и ориентацию экрана."]], "en": [["🎬", "New comic", "Tap “New comic” and choose a panel layout or a ready-made story. Ready-made stories are view-only: tap “Make my own comic”, enter a title and you get your own copy to edit."], ["🖼️", "Panels", "Tap a panel to open it. The “+” button adds a character, a speech bubble, a prop, an animal, food, a sound effect or your own photo. The panel menu has backgrounds, effects, shapes and copying."], ["🧍", "Characters", "Drag a character with your finger, change its size and rotation. Select a character to get pose, face, outfit, headwear, shoes, build, height, head turn, shadow and flip."], ["💬", "Bubbles and text", "Add a bubble (speech, thought, shout, whisper, caption) and type your text. The tail points to the character. A word between asterisks *like this* is highlighted. You can add a second tail and bend it."], ["📚", "Pages", "Switch pages at the bottom: add a cover, add a new page or delete one. Drag panel borders to resize panels."], ["🧩", "Handy tools", "Layers and alignment, locking, copy and paste. Undo and Redo buttons. Your comic is saved automatically."], ["📤", "Save and share", "Save a page as PNG or JPG, the whole comic as PDF, or make a 9:16 story image and share it."], ["⭐", "More", "“Theme of the day” suggests a story idea. In “Color theme” you can choose the app’s look, and you can also change the language and screen orientation."]], "uz": [["🎬", "Yangi komiks", "“Yangi komiks”ni bosing va kadrlar joylashuvini yoki tayyor hikoyani tanlang. Tayyor hikoyalarni faqat ko‘rish mumkin: “O‘z komiksimni yaratish”ni bosing, nom kiriting — tahrirlash uchun o‘z nusxangiz tayyor."], ["🖼️", "Kadr", "Kadrni ochish uchun ustiga bosing. “+” tugmasi qahramon, matnli pufak, buyum, hayvon, taom, tovush yoki o‘z rasmingizni qo‘shadi. Kadr menyusida fon, effektlar, shakl va nusxalash bor."], ["🧍", "Qahramonlar", "Qahramonni barmoq bilan suring, o‘lchami va burilishini o‘zgartiring. Qahramonni tanlasangiz: holat, yuz, kiyim, bosh kiyim, poyabzal, gavda, bo‘y, bosh burilishi, soya va aks ettirish."], ["💬", "Pufak va matn", "Pufak qo‘shing (nutq, o‘y, qichqiriq, shivir, muallif yozuvi) va matn yozing. Dumcha qahramonga qaraydi. Yulduzchalar orasidagi *so‘z* ajratib ko‘rsatiladi. Ikkinchi dumcha qo‘shish va egish mumkin."], ["📚", "Sahifalar", "Pastda sahifalar almashadi: muqova, yangi sahifa qo‘shing yoki keraksizini o‘chiring. Kadr chegaralarini surib, o‘lchamini o‘zgartiring."], ["🧩", "Qulayliklar", "Qatlamlar va tekislash, qulflash, nusxa olish va qo‘yish. “Bekor qilish” va “Qaytarish” tugmalari. Komiks avtomatik saqlanadi."], ["📤", "Saqlash va ulashish", "Sahifani PNG yoki JPG, butun komiksni PDF qilib saqlang yoki 9:16 storis rasmini yasab ulashing."], ["⭐", "Yana", "“Kun mavzusi” hikoya g‘oyasini beradi. “Rang mavzusi”da ilova ko‘rinishini tanlash, shuningdek til va ekran yo‘nalishini o‘zgartirish mumkin."]]};
+const HELP={"ru": [["🎬", "Новый комикс", "Нажмите «Новый комикс» и выберите раскладку кадров или готовую историю. Готовые истории можно только смотреть: нажмите «Сделать свой комикс», введите название — и получите свою копию для редактирования."], ["🧊", "Три стиля", "При создании комикса выберите стиль: «Новый», «3D» или «Классический». В 3D свои герои, фоны, предметы и готовые истории. Комикс в 3D нельзя перевести в другой стиль. Фон в 3D можно сдвинуть: потяните за пустое место кадра."], ["🖼️", "Кадр", "Нажмите на кадр, чтобы открыть его. Кнопка «+» добавляет персонажа, пузырь с текстом, предмет, животное, еду, звук или своё фото. В меню кадра — фон, эффекты, форма и копирование кадра."], ["🧍", "Персонажи", "Перетаскивайте героя пальцем, меняйте размер и поворот. Выделите героя — в меню появятся поза, лицо, одежда, головной убор, обувь, телосложение, рост, поворот головы, тень и отражение."], ["💬", "Пузыри и текст", "Добавьте пузырь (речь, мысль, крик, шёпот, плашка автора) и впишите текст. Хвостик тянется к герою. Слово между звёздочками *так* будет выделено. Можно добавить второй хвост и изогнуть его."], ["📚", "Страницы", "Внизу переключаются страницы: можно добавить обложку, новую страницу, удалить лишнюю. Границы кадров можно тянуть, чтобы менять их размер."], ["🧩", "Удобства", "Слои и выравнивание, блокировка элемента, копирование и вставка. Кнопки «Отменить» и «Повторить». Комикс сохраняется автоматически."], ["📤", "Сохранить и поделиться", "Сохраните страницу в PNG или JPG, весь комикс — в PDF, или сделайте картинку для сторис 9:16 и поделитесь ею."], ["⭐", "Ещё", "«Тема дня» подскажет идею для истории. В «Настройках» на главном экране можно выбрать цветовую тему, сменить язык и ориентацию экрана."]], "en": [["🎬", "New comic", "Tap “New comic” and choose a panel layout or a ready-made story. Ready-made stories are view-only: tap “Make my own comic”, enter a title and you get your own copy to edit."], ["🧊", "Three styles", "Choose a style when you create a comic: New, 3D or Classic. 3D has its own characters, backgrounds, objects and stories. A 3D comic can’t be switched to another style. To shift a 3D background, drag an empty place in the panel."], ["🖼️", "Panels", "Tap a panel to open it. The “+” button adds a character, a speech bubble, a prop, an animal, food, a sound effect or your own photo. The panel menu has backgrounds, effects, shapes and copying."], ["🧍", "Characters", "Drag a character with your finger, change its size and rotation. Select a character to get pose, face, outfit, headwear, shoes, build, height, head turn, shadow and flip."], ["💬", "Bubbles and text", "Add a bubble (speech, thought, shout, whisper, caption) and type your text. The tail points to the character. A word between asterisks *like this* is highlighted. You can add a second tail and bend it."], ["📚", "Pages", "Switch pages at the bottom: add a cover, add a new page or delete one. Drag panel borders to resize panels."], ["🧩", "Handy tools", "Layers and alignment, locking, copy and paste. Undo and Redo buttons. Your comic is saved automatically."], ["📤", "Save and share", "Save a page as PNG or JPG, the whole comic as PDF, or make a 9:16 story image and share it."], ["⭐", "More", "“Theme of the day” suggests a story idea. In “Settings” on the home screen you can choose a color theme and change the language and screen orientation."]], "uz": [["🎬", "Yangi komiks", "“Yangi komiks”ni bosing va kadrlar joylashuvini yoki tayyor hikoyani tanlang. Tayyor hikoyalarni faqat ko‘rish mumkin: “O‘z komiksimni yaratish”ni bosing, nom kiriting — tahrirlash uchun o‘z nusxangiz tayyor."], ["🧊", "Uch xil uslub", "Komiks yaratishda uslubni tanlang: «Yangi», «3D» yoki «Klassik». 3D’da o‘z qahramonlari, fonlari, buyumlari va tayyor hikoyalari bor. 3D komiksni boshqa uslubga o‘tkazib bo‘lmaydi. 3D fonni surish uchun kadrning bo‘sh joyidan torting."], ["🖼️", "Kadr", "Kadrni ochish uchun ustiga bosing. “+” tugmasi qahramon, matnli pufak, buyum, hayvon, taom, tovush yoki o‘z rasmingizni qo‘shadi. Kadr menyusida fon, effektlar, shakl va nusxalash bor."], ["🧍", "Qahramonlar", "Qahramonni barmoq bilan suring, o‘lchami va burilishini o‘zgartiring. Qahramonni tanlasangiz: holat, yuz, kiyim, bosh kiyim, poyabzal, gavda, bo‘y, bosh burilishi, soya va aks ettirish."], ["💬", "Pufak va matn", "Pufak qo‘shing (nutq, o‘y, qichqiriq, shivir, muallif yozuvi) va matn yozing. Dumcha qahramonga qaraydi. Yulduzchalar orasidagi *so‘z* ajratib ko‘rsatiladi. Ikkinchi dumcha qo‘shish va egish mumkin."], ["📚", "Sahifalar", "Pastda sahifalar almashadi: muqova, yangi sahifa qo‘shing yoki keraksizini o‘chiring. Kadr chegaralarini surib, o‘lchamini o‘zgartiring."], ["🧩", "Qulayliklar", "Qatlamlar va tekislash, qulflash, nusxa olish va qo‘yish. “Bekor qilish” va “Qaytarish” tugmalari. Komiks avtomatik saqlanadi."], ["📤", "Saqlash va ulashish", "Sahifani PNG yoki JPG, butun komiksni PDF qilib saqlang yoki 9:16 storis rasmini yasab ulashing."], ["⭐", "Yana", "“Kun mavzusi” hikoya g‘oyasini beradi. Bosh sahifadagi “Sozlamalar”da rang mavzusini tanlash, til va ekran yo‘nalishini o‘zgartirish mumkin."]]};
 function showHelp(){const el=$('#sheet'),L=HELP[S.lang]||HELP.en;
  el.innerHTML=`<div class="sheetbox"><div class="sheethead"><span>${t('help')}</span><button class="tb" id="shClose">${ic('close')}</button></div><div class="helpbox">${L.map(([e,h,p])=>`<div class="helpitem"><div class="helpe">${e}</div><div><b>${esc(h)}</b><p>${esc(p)}</p></div></div>`).join('')}</div></div>`;
  el.classList.add('on');const close=()=>{el.classList.remove('on');el.innerHTML='';};$('#shClose').onclick=close;el.onclick=e=>{if(e.target===el)close();};}
@@ -372,14 +480,19 @@ function orient(){return store.get('comics.orient','portrait');}
 function applyOrient(){Native.call('setOrientation',orient());}
 function layoutThumb(k){const r=LAYOUTS[k];return `<svg viewBox="0 0 ${PAGE_W} ${PAGE_H}" class="lt"><rect width="${PAGE_W}" height="${PAGE_H}" fill="#fff"/>${r.map(([x,y,w,h])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#f9e79f" stroke="#1b1b1b" stroke-width="16"/>`).join('')}</svg>`;}
 function plural(n){if(S.lang==='ru'){const f=n%10===1&&n%100!==11?'кадр':(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'кадра':'кадров');return n+' '+f;}return n+' '+t('panelsN');}
+const artName=v=>t(v===3?'art3d':v===2?'artNew':'artOld');
+function artChooser(){const c=CE.CHARS.find(z=>z.id==='alisher').config,f=()=>CE.figure(Object.assign({},CE.POSES.wave,{face:'smileBig'}),c,{});
+ const pic={2:()=>`<g filter="url(#cel${CE.celSize(1)})">${f()}</g>`,1:f};
+ return `<div class="sect">${t('artStyle')}</div><div class="artrow">${[2,3,1].map(v=>`<button class="artc${newArt()===v?' on':''}" data-nart="${v}">${v===3?C3.thumb('alisher_stand_smile','0 0 104 104').replace('height="100%"','height="274" preserveAspectRatio="xMidYMin meet"'):`<svg viewBox="110 330 360 360">${withArt(v,pic[v])}</svg>`}<span>${artName(v)}</span></button>`).join('')}</div>`;}
 /* mode: 'new' = new comic (with story templates), 'add' = add a page to the open comic */
 function renderLayouts(mode,title){
  const add=mode==='add';
  $('#layouts').innerHTML=`<div class="topbar"><button class="tb" id="lBack">${ic('back')}</button><div class="ttl">${add?t('addPage'):(title?esc(title):t('chooseLayout'))}</div></div><div class="lscroll">
- ${add||title?'':`<div class="sect">${t('templates')} · ${TEMPLATES.length}</div><div class="catrow">${TCATS.map(c=>`<button class="chip${(S.tcat||'all')===c?' on':''}" data-cat="${c}">${t('cat_'+c)}</button>`).join('')}</div><div class="tgrid">${TEMPLATES.map((T,i)=>(S.tcat&&S.tcat!=='all'&&T.cat!==S.tcat)?'':`<button class="tcard" data-t="${i}"><span class="temo">${T.e}</span><b>${esc(L3(T.title))}</b><small>${esc(L3(T.sub))} · ${T.panels.length} ${t('panelsShort')}${T.panels.length>4?' · '+Math.ceil(T.panels.length/4)+' '+t('pagesN'):''}</small></button>`).join('')}</div><div class="sect">${t('blank')}</div>`}
+ ${add?'':artChooser()}${add||title?'':`<div class="sect">${t('templates')} · ${stories(newArt()===3).length}</div><div class="catrow">${TCATS.map(c=>`<button class="chip${(S.tcat||'all')===c?' on':''}" data-cat="${c}">${t('cat_'+c)}</button>`).join('')}</div><div class="tgrid">${(setArt(newArt()),stories(newArt()===3)).map((T,i)=>(S.tcat&&S.tcat!=='all'&&T.cat!==S.tcat)?'':`<button class="tcard" data-t="${i}"><span class="temo">${T.e}</span><b>${esc(tl3(T,T.title))}</b><small>${T.sub?esc(L3(T.sub)):'3D'} · ${T.panels.length} ${t('panelsShort')}${T.panels.length>4?' · '+Math.ceil(T.panels.length/4)+' '+t('pagesN'):''}</small></button>`).join('')}</div><div class="sect">${t('blank')}</div>`}
  <div class="lgrid">${['1','2h','2v','3','4','6'].map(k=>`<button class="lcard" data-k="${k}">${layoutThumb(k)}<span>${plural(LAYOUTS[k].length)}</span></button>`).join('')}</div></div>`;
  $('#lBack').onclick=()=>{if(add){renderPage();show('page');}else show('home');};
  $$('#layouts [data-t]').forEach(b=>b.onclick=()=>previewTemplate(+b.dataset.t));
+ $$('#layouts [data-nart]').forEach(b=>b.onclick=()=>{store.set('comics.nart',+b.dataset.nart);const y=$('.lscroll').scrollTop;renderLayouts(mode,title);$('.lscroll').scrollTop=y;});
  $$('#layouts [data-cat]').forEach(b=>b.onclick=()=>{S.tcat=b.dataset.cat;const y=$('.lscroll').scrollTop;renderLayouts(mode,title);$('.lscroll').scrollTop=y;});
  $$('#layouts [data-k]').forEach(b=>b.onclick=()=>{
   if(add){pushUndo();S.proj.pages.splice(S.pg+1,0,newPage(b.dataset.k));S.pg++;saveProject(true);renderPage();show('page');return;}
@@ -388,21 +501,21 @@ function renderLayouts(mode,title){
 }
 /* read-only preview of a story template; the user works on a named copy */
 function previewTemplate(i){
- const T=TEMPLATES[i],tp=buildTemplate(T);let k=0;S.tplv=true;
+ setArt(newArt());const d3=is3(),T=stories(d3)[i],build=()=>d3?(T.lines?buildTemplate3(T):buildStory3(T)):buildTemplate(T),tp=build();let k=0;S.tplv=true;
  const draw=()=>{const n=tp.pages.length;
-  $('#layouts').innerHTML=`<div class="topbar"><button class="tb" id="tvBack">${ic('back')}</button><div class="ttl">${T.e} ${esc(L3(T.title))}</div></div>
+  $('#layouts').innerHTML=`<div class="topbar"><button class="tb" id="tvBack">${ic('back')}</button><div class="ttl">${T.e} ${esc(tl3(T,T.title))}</div></div>
   <div class="pnav"><button class="tb" id="tvPrev"${k?'':' disabled'}>‹</button><span class="pgl">${t('page')} ${k+1}/${n}</span><button class="tb" id="tvNext"${k<n-1?'':' disabled'}>›</button><span class="sp"></span><span class="ro">${ic('lock')}${t('readOnly')}</span></div>
   <div class="pagewrap tview">${pageSvg(tp.pages[k],false)}</div><div class="hint">${t('tplInfo')}</div>
   <div class="navrow"><button class="big primary" id="tvUse">${ic('plus')}${t('tplUse')}</button></div>`;
   $('#tvBack').onclick=()=>{S.tplv=false;renderLayouts('new');};
   $('#tvPrev').onclick=()=>{if(k>0){k--;draw();}};$('#tvNext').onclick=()=>{if(k<n-1){k++;draw();}};
-  $('#tvUse').onclick=()=>textBox(t('tplName'),L3(T.title),v=>{const p=buildTemplate(T);p.title=v.trim()||L3(T.title);S.tplv=false;openProject(p);saveProject(true);renderPage();show('page');toast(t('tplHint'));});};
+  $('#tvUse').onclick=()=>textBox(t('tplName'),tl3(T,T.title),v=>{const p=build();p.title=v.trim()||tl3(T,T.title);S.tplv=false;openProject(p);saveProject(true);renderPage();show('page');toast(t('tplHint'));});};
  draw();show('layouts');
 }
 function renderMy(){
  const list=projects(), th=store.get('comics.thumbs',{});
  $('#my').innerHTML=`<div class="topbar"><button class="tb" id="mBack">${ic('back')}</button><div class="ttl">${t('myComics')}</div></div>
- <div class="mylist">${list.length?list.map(p=>`<div class="mycard" data-id="${p.id}"><div class="mth">${th[p.id]?`<img src="${th[p.id]}" alt="">`:layoutThumb(p.pages[0].layout)}</div><div class="mtt">${esc(p.title)}<small>${new Date(p.updated).toLocaleDateString()}${p.pages.length>1?' · '+p.pages.length+' '+t('pagesN'):''}</small></div><button class="tb" data-dup="${p.id}">${ic('copy')}</button><button class="tb del" data-del="${p.id}">${ic('trash')}</button></div>`).join(''):`<p class="empty">${t('empty')}</p>`}</div>`;
+ <div class="mylist">${list.length?list.map(p=>`<div class="mycard" data-id="${p.id}"><div class="mth">${th[p.id]?`<img src="${th[p.id]}" alt="">`:layoutThumb(p.pages[0].layout)}</div><div class="mtt">${esc(p.title)}<small>${new Date(p.updated).toLocaleDateString()}${p.pages.length>1?' · '+p.pages.length+' '+t('pagesN'):''}${p.art===3?' · 3D':''}</small></div><button class="tb" data-dup="${p.id}">${ic('copy')}</button><button class="tb del" data-del="${p.id}">${ic('trash')}</button></div>`).join(''):`<p class="empty">${t('empty')}</p>`}</div>`;
  $('#mBack').onclick=()=>show('home');
  $$('#my .mycard').forEach(c=>c.onclick=e=>{if(e.target.closest('[data-del],[data-dup]'))return;const p=projects().find(x=>x.id===c.dataset.id);if(p){openProject(p);renderPage();show('page');}});
  $$('#my [data-dup]').forEach(b=>b.onclick=()=>{const p=projects().find(x=>x.id===b.dataset.dup);if(!p)return;const c=clone(p);c.id=uid()+Date.now().toString(36);c.title=p.title+' (2)';c.updated=Date.now();const l=projects();l.unshift(c);if(!store.set('comics.projects',l))toast(t('noSpace'));renderMy();});
@@ -474,8 +587,10 @@ function framesBox(){
   ['paper',t('paper'),['#ffffff','#1b1b1b','#fff4c9','#d6eaf8'].map(c=>[c,`<i class="sw" style="background:${c}"></i>`])]];
  const draw=()=>{const st=Object.assign(pstyle(page),{paper:page.paper||'#ffffff'});
   $('#modal').innerHTML=`<div class="mbox"><div class="mt">${t('frames')}</div>${G.map(([k,l,o])=>`<div class="og"><div class="ol">${l}</div><div class="orow">${o.map(([v,lab])=>`<button class="chip${st[k]===v?' on':''}" data-k="${k}" data-v="${v}">${lab}</button>`).join('')}</div></div>`).join('')}
+  <div class="og"><div class="ol">${t('artStyle')}</div><div class="orow">${is3()?`<span class="chip on">${artName(3)}</span><span class="rhint">${t('art3dFixed')}</span>`:[[2,'artNew'],[1,'artOld']].map(([v,l])=>`<button class="chip${artOf(S.proj)===v?' on':''}" data-art="${v}">${t(l)}</button>`).join('')}</div></div>
   <div class="mrow"><button class="big primary" id="mOk">${t('ok')}</button></div></div>`;
   $('#modal').classList.add('on');
+  $$('#modal [data-art]').forEach(b=>b.onclick=()=>{S.proj.art=+b.dataset.art;setArt(S.proj.art);saveProject(true);renderPage();draw();});
   $$('#modal [data-k]').forEach(b=>b.onclick=()=>{pushUndo();const k=b.dataset.k,v=isNaN(+b.dataset.v)?b.dataset.v:+b.dataset.v;
    if(k==='paper')page.paper=v;else page.style=Object.assign({},page.style||{},{[k]:v});saveProject(true);renderPage();draw();});
   $('#mOk').onclick=closeModal;};
@@ -1247,7 +1362,102 @@ const TEMPLATES=[
    {bg:'underwater',c:[['rusalka','wave',.3,'smileBig']],b:[['caption',4,.5,.08]],o:[['animal','shark',.7,.72,1.8]]},
    {bg:'underwater',c:[['rusalka','point',.35,'concerned',0,'exclaim']],b:[['speech',5,.38,.14,0]],o:[['prop','waterbottle',.75,.85,.35],['prop','box',.88,.9,.35]]},
    {bg:'underwater',c:[['rusalka','squat',.35,'driven']],b:[['speech',6,.38,.14,0]],o:[['prop','shopbag',.62,.88,.4],['animal','octopus',.82,1,.5]]},
-   {bg:'underwater',fx:'flash',c:[['rusalka','hooray',.4,'smileLOL',0,'hearts']],b:[['caption',7,.5,.08]],o:[['animal','clownfish',.8,.5,.4],['animal','turtle',.8,1,.8]]}]}
+   {bg:'underwater',fx:'flash',c:[['rusalka','hooray',.4,'smileLOL',0,'hearts']],b:[['caption',7,.5,.08]],o:[['animal','clownfish',.8,.5,.4],['animal','turtle',.8,1,.8]]}]},
+{cat:'nature',e:'⛄',title:['Снеговик и шапка','The snowman’s hat','Qorbobo va shapka'],sub:['Зимняя история','Winter story','Qish hikoyasi'],lines:[
+  ['Выпал первый снег!','The first snow has fallen!','Birinchi qor yog‘di!'],
+  ['Мадина, лепим снеговика!','Madina, let’s build a snowman!','Madina, qorbobo yasaymiz!'],
+  ['Какой красивый! Только он *мёрзнет*…','He’s lovely! But he looks *cold*…','Qanday chiroyli! Lekin u *sovqotyapti*…'],
+  ['Снеговики не мёрзнут!','Snowmen don’t get cold!','Qorbobolar sovqotmaydi!'],
+  ['А вот *ты* без шапки дрожишь!','But *you* are shivering without a hat!','Lekin *sen* shapkasiz titrayapsan!'],
+  ['Апчхи!','Achoo!','Apshu!'],
+  ['Держи. Бабушка связала две.','Here. Grandma knitted two.','Ol. Buvim ikkita to‘qigan.'],
+  ['Дома — горячий чай с лимоном.','At home — hot tea with lemon.','Uyda — limonli issiq choy.'],
+  ['Зимой шапка нужна *всем*!','In winter *everyone* needs a hat!','Qishda shapka *hammaga* kerak!'],
+  ['Кроме снеговика!','Except the snowman!','Qorbobodan tashqari!']],
+  panels:[{bg:'winter',c:[['alisher','hooray',.34,'smileLOL',0,null,{outfit:'parka'}]],b:[['caption',0,.5,.08],['shout',1,.5,.27,0]],o:[['prop','snowman',.82,.78,.62]]},
+   {bg:'winter',c:[['madina','point',.36,'concerned',0,null,{outfit:'parka',torso:'#d63384',sleeve:'#d63384',hat:'beanie'}]],b:[['speech',2,.45,.17,0]],o:[['prop','snowman',.76,.78,.95]]},
+   {bg:'winter',c:[['madina','stand',.27,'suspicious',0,null,{outfit:'parka',torso:'#d63384',sleeve:'#d63384',hat:'beanie'}],['alisher','stand',.72,'smileBig',1,null,{outfit:'parka'}]],b:[['speech',3,.62,.12,1],['speech',4,.38,.33,0]]},
+   {bg:'winter',c:[['alisher','cross',.42,'concernedFear',0,'sweatdrop',{outfit:'parka'}]],b:[['shout',5,.5,.2,0]]},
+   {bg:'winter',c:[['madina','give',.28,'smile',0,null,{outfit:'parka',torso:'#d63384',sleeve:'#d63384',hat:'beanie'}],['alisher','stand',.74,'cute',1,'blush',{outfit:'parka'}]],b:[['speech',6,.42,.15,0]]},
+   {bg:'kitchen2',c:[['karima','stand',.2,'calm'],['alisher','drink',.52,'eatingHappy',0,null,{hat:null}],['madina','stand',.82,'smile',1]],b:[['caption',7,.5,.08]]},
+   {bg:'winter',c:[['alisher','thumbsup',.3,'smileBig',0,null,{outfit:'parka',hat:'beanie'}],['madina','wave',.72,'smileLOL',1,null,{outfit:'parka',torso:'#d63384',sleeve:'#d63384',hat:'beanie'}]],b:[['speech',8,.36,.13,0],['speech',9,.66,.32,1]],o:[['prop','snowman',.52,.78,.6]]}]},
+ {cat:'family',e:'🌌',title:['Звёзды над кишлаком','Stars over the village','Qishloq ustidagi yulduzlar'],sub:['Тихая история','A quiet story','Sokin hikoya'],lines:[
+  ['Вечером в кишлаке погас свет.','One evening the lights went out in the village.','Kechqurun qishloqda chiroq o‘chdi.'],
+  ['Телефон сел… Мне *скучно*!','My phone is dead… I’m *bored*!','Telefon o‘chib qoldi… *Zerikdim*!'],
+  ['Пойдём, Тимур. Покажу тебе *самый большой экран*.','Come, Timur. I’ll show you the *biggest screen*.','Yur, Temur. Senga *eng katta ekranni* ko‘rsataman.'],
+  ['Ого… Сколько звёзд!','Wow… So many stars!','Voy… Qancha yulduz!'],
+  ['Вон те семь — *Большой Ковш*.','Those seven are the *Big Dipper*.','Ana u yettitasi — *Katta Cho‘mich*.'],
+  ['По нему путники находили дорогу.','Travellers used it to find their way.','Yo‘lovchilar u orqali yo‘l topishgan.'],
+  ['А Улугбек считал звёзды?','Did Ulugh Beg count the stars?','Ulug‘bek yulduzlarni sanaganmi?'],
+  ['Да! И составил их *список* — больше тысячи.','Yes! He made a *list* of them — over a thousand.','Ha! U ularning *ro‘yxatini* tuzgan — mingdan ortiq.'],
+  ['Свет дали! Домой?','The lights are back! Home?','Chiroq keldi! Uygami?'],
+  ['Бобо, давай ещё *немножко*…','Grandpa, just a *little* longer…','Bobo, yana *ozgina*…']],
+  panels:[{bg:'kishlak_night',c:[['timur','shrug',.5,'tired']],b:[['caption',0,.5,.08],['speech',1,.55,.26,0]]},
+   {bg:'kishlak_night',c:[['rahim','point',.3,'calm'],['timur','stand',.76,'suspicious',1]],b:[['speech',2,.42,.15,0]]},
+   {bg:'kishlak_night',c:[['timur','lookup',.42,'awe',0,'sparkle']],b:[['speech',3,.5,.17,0]]},
+   {bg:'forest_night',c:[['rahim','point',.3,'smile'],['timur','lookup',.76,'awe',1]],b:[['speech',4,.4,.12,0],['caption',5,.5,.93]]},
+   {bg:'forest_night',c:[['timur','think',.27,'smile',0,'question'],['rahim','explain',.72,'explaining',1]],b:[['speech',6,.34,.12,0],['speech',7,.62,.31,1]]},
+   {bg:'kishlak_night',c:[['rahim','stand',.3,'smile'],['timur','hug',.72,'cute',1,'hearts']],b:[['speech',8,.36,.12,0],['speech',9,.62,.31,1]]}]},
+ {cat:'nature',e:'🐦',title:['Птенец','The little bird','Polapon'],sub:['О доброте','About kindness','Mehribonlik haqida'],lines:[
+  ['Сабина и Дима гуляли в лесу.','Sabina and Dima were walking in the forest.','Sabina va Dima o‘rmonda sayr qilishardi.'],
+  ['Пи-и!','Peep!','Chi-i!'],
+  ['Смотри, птенец! Он *упал*?','Look, a baby bird! Did it *fall*?','Qara, polapon! U *yiqildimi*?'],
+  ['Возьмём его домой!','Let’s take it home!','Uni uyga olib ketamiz!'],
+  ['Подожди. Он в перьях — *учится летать*.','Wait. It has feathers — it’s *learning to fly*.','To‘xta. Uning patlari bor — *uchishni o‘rganyapti*.'],
+  ['Мама-птица где-то рядом.','Its mum is somewhere close.','Ona qush yaqin joyda.'],
+  ['Отойдём и посмотрим тихо…','Let’s step back and watch quietly…','Chetlanib, jimgina kuzatamiz…'],
+  ['Прилетела! Кормит его!','She’s here! She’s feeding it!','Uchib keldi! Uni boqyapti!'],
+  ['Иногда помочь — значит *не мешать*.','Sometimes helping means *not disturbing*.','Ba’zan yordam berish — *xalal bermaslik*.']],
+  panels:[{bg:'forest',c:[['sabina','walk',.3,'smile'],['dima','walk',.7,'smileBig']],b:[['caption',0,.5,.08]],o:[['sfx',1,.5,.3,1.1]]},
+   {bg:'forest',c:[['sabina','squat',.3,'concerned',0,'exclaim'],['dima','stand',.72,'awe',1]],b:[['speech',2,.36,.13,0],['speech',3,.64,.32,1]],o:[['animal','chick',.54,1,.9]]},
+   {bg:'forest',c:[['sabina','explain',.36,'explaining']],b:[['speech',4,.5,.13,0],['speech',5,.6,.33,0]],o:[['animal','chick',.8,1,1]]},
+   {bg:'forest',c:[['sabina','sneak',.3,'smile',1],['dima','sneak',.68,'cheeky',1]],b:[['whisper',6,.42,.16,0]]},
+   {bg:'forest',c:[['dima','lookdown',.22,'smileBig',0,'hearts']],b:[['speech',7,.42,.15,0]],o:[['animal','chick',.56,1,.9],['animal','sparrow',.76,1,1.1]]},
+   {bg:'forest',fx:'flash',c:[['sabina','hug',.3,'cute'],['dima','thumbsup',.72,'smile',1]],b:[['caption',8,.5,.1]]}]},
+ {cat:'fun',e:'🪁',title:['Воздушный змей','The kite','Varrak'],sub:['О дружбе, 6 кадров','About friendship, 6 panels','Do‘stlik haqida, 6 kadr'],lines:[
+  ['Лети, змей! Выше всех!','Fly, kite! Higher than anyone!','Uch, varrak! Hammadan baland!'],
+  ['ХРУСТЬ!','CRUNCH!','QARS!'],
+  ['Он *застрял* на дереве…','It’s *stuck* in the tree…','U daraxtga *ilinib qoldi*…'],
+  ['Залезу и достану!','I’ll climb up and get it!','Chiqib olaman!'],
+  ['Стой! Это *опасно*. Позовём взрослых.','Stop! That’s *dangerous*. Let’s call a grown-up.','To‘xta! Bu *xavfli*. Kattalarni chaqiramiz.'],
+  ['Молодцы, что позвали. Вот он!','Good that you called me. Here it is!','Chaqirganingiz yaxshi bo‘libdi. Mana u!'],
+  ['Порвался… Но мы *починим* вместе!','It’s torn… But we’ll *fix it* together!','Yirtilibdi… Lekin birga *tuzatamiz*!'],
+  ['Теперь у него три хозяина!','Now it has three owners!','Endi uning uchta egasi bor!']],
+  panels:[{bg:'park',c:[['timur','hooray',.38,'smileLOL']],b:[['shout',0,.45,.16,0]],o:[['prop','kite',.8,.3,.8]]},
+   {bg:'park',c:[['timur','facepalm',.4,'concerned',0,'sweatdrop'],['sabina','stand',.72,'concerned',1]],b:[['speech',2,.4,.14,0]],o:[['prop','kite',.9,.36,.6],['sfx',1,.68,.34,1]]},
+   {bg:'park',c:[['timur','point',.28,'driven'],['sabina','stop',.72,'serious',1]],b:[['speech',3,.34,.11,0],['speech',4,.6,.31,1]]},
+   {bg:'park',c:[['shavkat','explain',.28,'smile'],['sabina','clap',.76,'smileBig',1]],b:[['speech',5,.4,.14,0]],o:[['prop','kite',.56,.6,.55]]},
+   {bg:'kidsroom',c:[['timur','stand',.28,'concerned'],['sabina','thumbsup',.72,'smileBig',1]],b:[['speech',6,.56,.14,1]],o:[['prop','scissors',.5,.9,.35],['prop','paper',.4,.92,.35]]},
+   {bg:'sky',c:[['timur','hooray',.22,'smileLOL'],['sabina','wave',.5,'smileBig'],['alisher','jump',.78,'smileLOL',1]],b:[['speech',7,.5,.12,1]],o:[['prop','kite',.84,.3,.7]]}]},
+ {cat:'fun',e:'🚀',title:['Бобур на Луне','Bobur on the Moon','Bobur Oyda'],sub:['Фантазия','Fantasy','Fantaziya'],lines:[
+  ['Три, два, один… *Пуск!*','Three, two, one… *Lift-off!*','Uch, ikki, bir… *Start!*'],
+  ['Я на Луне! Как *легко* прыгать!','I’m on the Moon! Jumping is so *easy*!','Men Oydaman! Sakrash juda *yengil*!'],
+  ['Здесь притяжение в *шесть раз* слабее.','Gravity here is *six times* weaker.','Bu yerda tortishish kuchi *olti marta* kam.'],
+  ['А вон и наша Земля. Какая голубая!','And there’s our Earth. How blue!','Ana Yerimiz. Qanday ko‘m-ko‘k!'],
+  ['Бобур! К доске!','Bobur! Come to the board!','Bobur! Doskaga!'],
+  ['А?.. Я был на Луне…','Huh?.. I was on the Moon…','A?.. Men Oyda edim…'],
+  ['Отлично! Вот и *расскажи* нам про неё.','Great! Then *tell* us about it.','Zo‘r! Unda u haqda bizga *gapirib ber*.'],
+  ['Пять с плюсом! Мечтай дальше.','A+! Keep dreaming.','A’lo! Orzu qilishda davom et.']],
+  panels:[{bg:'space',fx:'speed',c:[['bobur:child','hooray',.45,'driven',0,null,{outfit:'astro',hat:'spacehelm'}]],b:[['caption',0,.5,.09]]},
+   {bg:'space',c:[['bobur:child','jump',.42,'smileLOL',0,null,{outfit:'astro',hat:'spacehelm'}]],b:[['speech',1,.52,.14,0]]},
+   {bg:'space',c:[['bobur:child','point',.4,'awe',0,'sparkle',{outfit:'astro',hat:'spacehelm'}]],b:[['caption',2,.5,.09],['speech',3,.6,.31,0]]},
+   {bg:'classroom',c:[['mohira','point',.28,'serious'],['bobur:child','sit_sleep',.74,'eyesClosed',1,'zzz',{outfit:'uniform_boy',hat:null}]],b:[['shout',4,.36,.14,0]]},
+   {bg:'classroom',c:[['mohira','stand',.28,'smile'],['bobur:child','scratch',.74,'fear',1,'sweat',{outfit:'uniform_boy',hat:null}]],b:[['speech',5,.74,.11,1],['speech',6,.56,.45,0]]},
+   {bg:'classroom',c:[['bobur:child','explain',.7,'explaining',1,null,{outfit:'uniform_boy',hat:null}],['mohira','clap',.26,'smileBig',0,'hearts']],b:[['speech',7,.38,.13,1]],o:[['prop','globe',.48,.82,.5]]}]},
+ {cat:'family',e:'🫓',title:['Первая лепёшка','My first bread','Birinchi non'],sub:['Семейная история','Family story','Oilaviy hikoya'],lines:[
+  ['Бувижон, научи меня печь *нон*!','Grandma, teach me to bake *non*!','Buvijon, menga *non* yopishni o‘rgating!'],
+  ['Сначала вымой руки, доченька.','First, wash your hands, dear.','Avval qo‘lingni yuv, qizim.'],
+  ['Мука, вода, соль и терпение.','Flour, water, salt and patience.','Un, suv, tuz va sabr.'],
+  ['Ой! Она *кривая*…','Oh! It’s *crooked*…','Voy! U *qiyshiq*…'],
+  ['Моя первая была ещё кривее!','My first one was even worse!','Mening birinchi nonim bundan ham qiyshiq edi!'],
+  ['К печи подходит только взрослый.','Only a grown-up goes near the hot oven.','Issiq tandirga faqat kattalar yaqinlashadi.'],
+  ['Кто испёк такую вкусноту?','Who baked something so tasty?','Bunday mazali nonni kim yopdi?'],
+  ['Я! *Вместе* с бувижон!','I did! *Together* with Grandma!','Men! Buvijonim bilan *birga*!']],
+  panels:[{bg:'kitchen',c:[['lola:girl','hug',.72,'smileBig',1],['karima','stand',.28,'calm']],b:[['speech',0,.6,.12,0],['speech',1,.38,.32,1]]},
+   {bg:'kitchen2',c:[['karima','explain',.28,'explaining'],['lola:girl','stand',.74,'smile',1]],b:[['speech',2,.42,.15,0]],o:[['prop','kazan',.52,.66,.5]]},
+   {bg:'kitchen2',c:[['lola:girl','facepalm',.7,'concerned',1,'sweatdrop'],['karima','stand',.27,'smileLOL']],b:[['speech',3,.64,.12,0],['speech',4,.4,.32,1]],o:[['prop','non',.5,.7,.5]]},
+   {bg:'mahalla',c:[['karima','walk',.4,'serious',0,null,null]],b:[['caption',5,.5,.09]]},
+   {bg:'home',c:[['shavkat','thumbsup',.27,'smileBig'],['lola:girl','hooray',.72,'smileLOL',1,'hearts']],b:[['speech',6,.38,.12,0],['speech',7,.62,.32,1]],o:[['prop','non',.5,.8,.6]]}]}
 ];
 ['school','fun','holiday','school','tale','tale','holiday','city','holiday','nature','fun','school','city','fun'].forEach((c,i)=>{if(TEMPLATES[i]&&!TEMPLATES[i].cat)TEMPLATES[i].cat=c;});
 const TCATS=['all','school','nature','city','family','holiday','tale','fun'];
@@ -1272,6 +1482,57 @@ function buildTemplate(T){
    placed.push({x:it.x,y:it.y,w:it.w,h:g.h});P.items.push(it);});
   (d.o||[]).filter(o=>o[0]==='sfx').forEach(([,li,x,y,sc])=>P.items.push({id:uid(),t:'sfx',text:L3(T.lines[li]),bg:'#f4d03f',fg:'#c0392b',x:w*x,y:h*y,s:ds*sc*1.4,r:-8}));
  });
+ return p;
+}
+/* the same stories in 3D: people, faces, places and things of the 2D templates are replaced with their 3D pictures */
+const TO3={
+ id:(b,ov,bg)=>{const [id,body]=b.split(':'),hat=ov&&ov.hat;if(id==='ulugbek'&&bg==='cafe')return 'fazyl';if(id==='natalya'&&body==='fem'&&ov)return hat==='platok'?'karima':'natasha';if(id==='ruslan'&&ov)return 'arsen';if(id==='petr'&&!ov)return 'dilnoza'; /* the doctor */
+ if(id==='lola')return body==='girl'?'lola':'nigora';if(id==='bobur'&&body==='child')return 'timur';return {dilnoza:'aigerim',mohira:'natalya',sanjar:'shavkat',natasha:'aigerim',ded_moroz:'dedmoroz',baba_yaga:'babayaga'}[id]||id;},
+ pose:{facepalm:'think',scratch:'think',squat:'sitfloor',kneel:'sitfloor',sneak:'walk',bow:'give',lookup:'stand',lookdown:'stand',cry:'stand',salute:'wave',drink:'tea',sit_sleep:'sit'},
+ tail:{sitfloor:'sit',dance:'hooray',walk:'fly',run:'fly',jump:'hooray',eat:'give',tea:'give'},
+ face:{smileBig:'joy',smile:'smile',smileLOL:'laugh',concerned:'sad',awe:'wow',lovingGrin1:'joy',explaining:'smile',tired:'tired',serious:'smirk',cheeky:'wink',cute:'shy',driven:'smirk',calm:'smile',eatingHappy:'joy',fear:'scared',suspicious:'smirk',concernedFear:'scared',veryAngry:'angry',rage:'shout',smileTeethGap:'delight',eyesClosed:'sleep',hectic:'scared'},
+ bg:{classroom:'class',city:'street',home:'dining',toyhall:'wedding',rain:'city_rain',road:'street',kitchen2:'kitchen_table',park_night:'night',diningroom:'dining',masjid_in:'mosque_in',masjid_out:'mosque',garage:'workshop',sea1:'sea_calm',sea2:'sea_waves',sea3:'sea_muddy',sea4:'sea_rough',sea5:'sea_black',sea6:'sea_storm',wf:'museum'},
+ obj:{watermelon:'melon',firstaid:'medkit',pills:'syrup',balloon:'balloons',trophy:'cup',alarm:'clock',kickscooter:'scooter'}};
+const inAir=(k,y)=>C3.AIR.includes(k)||(y<.5&&C3.ANI[k])||k==='map'||(k==='chalkboard'&&y<.6);
+function buildTemplate3(T){
+ const p=newProject('4',tl3(T,T.title));p.art=3;p.pages=[];
+ for(let k=0;k<T.panels.length;k+=4){const n=Math.min(4,T.panels.length-k);p.pages.push(newPage({1:'1',2:'2h',3:'3',4:'4'}[n]));}
+ T.panels.forEach((d,j)=>{const page=p.pages[Math.floor(j/4)],i=j%4,R=LAYOUTS[page.layout],[,,w,h]=R[i],P=page.panels[i],u=Math.min(h/670,w/470),floor=h-25*u;
+  const b0=d.bg.split(':')[0],bk=TO3.bg[b0]||b0;P.bg='3:'+(C3.BGS[bk]?bk:'park')+':'+[.3,.7,.5,.15,.85][(j*2+T.panels.length)%5];if(d.fx)P.fx=d.fx;if(d.flt)P.flt=d.flt;
+  const cs=d.c.map(([idb,pose,x,face,flip,fx,ov])=>{const n=TO3.id(idb,ov,b0);if(!C3.HERO[n])return null;const has=C3.HERO[n].p;let q=TO3.pose[pose]||pose;if(!has.includes(q))q=n==='rusalka'&&TO3.tail[q]||'stand';if(!has.includes(q))q='stand';
+   let e=TO3.face[face]||'smile';if(pose==='cry')e='cry';if(fx==='zzz')e='sleep';if(fx==='tears')e='cry';if(fx==='blush'&&e==='smile')e='shy';return {id:uid(),t:'h3',n,p:q,e,x:w*x,y:floor,s:1,flip:!!flip};});
+  const real=cs.filter(Boolean),H=Math.max(1,...real.map(c=>C3.size(c.n+'_stand_smile')[1])),nb=(d.b||[]).filter(b=>b[0]!=='caption').length;
+  const base=Math.min(real.length>3?.5:real.length>2?.6:.84,(nb>1?.50:nb?.61:.72)*670/H)*u;real.forEach(c=>{c.s=c.p==='lie'?base*.72:base;});
+  if(real.length>1){real.sort((a,b)=>a.x-b.x);real.forEach((c,k)=>{const m=90*c.s;c.x=Math.max(m,Math.min(w-m,c.x));});}
+  const o3=[],back=[];(d.o||[]).forEach(([ty,k,x,y,sc])=>{if(ty==='sfx')return;k=TO3.obj[k]||k;if(!C3.meta['pr_'+k])return;const ani=ty==='animal',z=C3.size('pr_'+k),air=inAir(k,y);let s=(ani?Math.min(k==='chick'||k==='sparrow'?.42:1.05,sc*.74):Math.max(.24,Math.min(.95,sc*.8)))*u;s=Math.min(s,w*.62/z[0]);
+   const it={id:uid(),t:'p3',k,x:Math.max(z[0]*s*.42,Math.min(w-z[0]*s*.42,w*x)),y:air?h*y+z[1]*s/2:floor+6*u,s,r:0,flip:ani&&x>.5};if(air)it.sh=false;(z[1]*s>h*.3||air?back:o3).push(it);});
+  P.items.push(...back,...real,...o3);
+  const placed=[],bb=(d.b||[]).slice().sort((p,q)=>(q[0]==='caption')-(p[0]==='caption'));
+  bb.forEach(([kind,li,x,y,ci])=>{const cap=kind==='caption',fs=Math.round(Math.max(22,Math.min(28,w/18)));
+   const it={id:uid(),t:'bub',kind,text:tl3(T,T.lines[li]),x:w*x,y:h*y,w:cap?w*0.9:Math.min(w*(tl3(T,T.lines[li]).length>44?.78:.62),420),h:cap?60:100,fs,tdx:0,tdy:0};
+   const ch=ci!=null?cs[ci]:null,g=bubbleGeom(it);if(!cap)it.x=Math.max(it.w*.5+4,Math.min(w-it.w*.5-4,it.x));const top=ch?ch.y-C3.size(C3.key(ch))[3]*ch.s:0;
+   if(ch&&!cap&&it.y+g.h/2>top-14)it.y=top-g.h/2-26;if(!cap)it.y=Math.max(g.h/2+12,it.y);
+   placed.forEach(r=>{if(Math.abs(r.x-it.x)<(r.w+it.w)/2-10&&it.y-g.h/2<r.y+r.h/2+8&&it.y+g.h/2>r.y-r.h/2)it.y=r.y+r.h/2+g.h/2+10;});
+   if(ch&&!cap){it.tdx=ch.x-it.x;it.tdy=Math.max(g.h/2+26,top+6-it.y);}
+   placed.push({x:it.x,y:it.y,w:it.w,h:g.h});P.items.push(it);});
+  (d.o||[]).filter(o=>o[0]==='sfx').forEach(([,li,x,y,sc])=>P.items.push({id:uid(),t:'sfx',text:tl3(T,T.lines[li]),bg:'#f4d03f',fg:'#c0392b',x:w*x,y:h*y,s:Math.min(h*0.82/780,w*0.9/420)*.8*sc*1.4,r:-8}));
+ });
+ return p;
+}
+/* a child is needed in «Bobur on the Moon»; in 3D Bobur is a grown-up, so the hero is Timur */
+const kid3=T=>is3()&&T.lines&&T.panels.some(d=>d.c.some(c=>c[0]==='bobur:child'));
+const tl3=(T,a)=>{const x=L3(a);return kid3(T)?x.replace(/Бобур/g,'Тимур').replace(/Bobur/g,L3(['','Timur','Temur'])):x;};
+const stories=d3=>d3?C3.STORIES.concat(TEMPLATES):TEMPLATES;
+/* 3D story: the numbers are for a 470x670 panel (layout '4') */
+function buildStory3(T){
+ const p=newProject('4',L3(T.title));p.art=3;
+ T.panels.forEach((d,i)=>{const P=p.pages[0].panels[i];P.bg=d.bg;if(d.fx)P.fx=d.fx;
+  d.it.forEach(a=>{
+   if(a[0]==='h')P.items.push({id:uid(),t:'h3',n:a[1],p:a[2],e:a[3],x:a[4],y:645,s:a[5],flip:!!a[6]});
+   else if(a[0]==='q')P.items.push(Object.assign({id:uid(),t:'p3',k:a[1],x:a[2],y:a[3],s:a[4],r:0,flip:!!a[5]},a[3]<540||C3.AIR.includes(a[1])?{sh:false}:{}));
+   else{const tx=L3(a[1]),fs=27,mw=Math.max(...wrap(tx,235,fs).map(l=>textW(l,fs))),w=Math.min(430,Math.max(170,mw/.72+8));
+    const it={id:uid(),t:'bub',kind:'speech',text:tx,x:a[2],y:a[3],w,h:80,fs,tdx:0,tdy:0},g=bubbleGeom(it);
+    it.x=Math.max(w/2+8,Math.min(462-w/2,it.x));it.y=Math.max(g.h/2+8,it.y);it.tdx=a[4]-it.x;it.tdy=Math.max(g.h/2+26,a[5]-it.y);P.items.push(it);}});});
  return p;
 }
 const THEMES=[
@@ -1387,7 +1648,7 @@ function bindStage(){
   const p=svgPt(e);
   if(h){const it=selItem(),two=h.dataset.handle==='tail2';drag={id:it.id,tail:two?2:1,sx:p.x,sy:p.y,ox:two?it.t2[0]:(it.tdx||0),oy:two?it.t2[1]:(it.tdy||0),moved:false};}
   else if(g){S.sel=g.dataset.id;const it=selItem();drag={id:it.id,sx:p.x,sy:p.y,ox:it.x,oy:it.y,moved:false};drawSelection();renderCtx();}
-  else {S.sel=null;drawSelection();renderCtx();drag={pan:true,sx:e.clientX,sy:e.clientY,cx0:S.view.cx,cy0:S.view.cy};}
+  else {S.sel=null;drawSelection();renderCtx();const bg=curPanel().bg;drag={pan:true,b3:bg&&bg.indexOf('3:')===0?bg3(bg,curRect()[2],curRect()[3]):null,sx:e.clientX,sy:e.clientY,cx0:S.view.cx,cy0:S.view.cy};}
   st.setPointerCapture(e.pointerId);e.preventDefault();
  });
  st.addEventListener('pointermove',e=>{
@@ -1395,7 +1656,10 @@ function bindStage(){
   if(!drag)return;
   if(drag.view){if(pointers.size<2)return;const ps=[...pointers.values()],d=Math.hypot(ps[0].x-ps[1].x,ps[0].y-ps[1].y),mx=(ps[0].x+ps[1].x)/2,my=(ps[0].y+ps[1].y)/2;
    S.view.z=Math.max(1,Math.min(5,drag.z0*d/drag.d0));applyView();const q=svgPt({clientX:mx,clientY:my});S.view.cx+=drag.pm.x-q.x;S.view.cy+=drag.pm.y-q.y;applyView();return;}
-  if(drag.pan){if(S.view.z<=1.001)return;const [,,w]=curRect(),sc=(w/S.view.z)/st.getBoundingClientRect().width;S.view.cx=drag.cx0-(e.clientX-drag.sx)*sc;S.view.cy=drag.cy0-(e.clientY-drag.sy)*sc;applyView();return;}
+  if(drag.pan){if(S.view.z<=1.001){ // not zoomed: an empty place moves the 3D background
+    const b=drag.b3;if(!b||b.free<2)return;const [,,w,h]=curRect(),dx=(e.clientX-drag.sx)*w/st.getBoundingClientRect().width;if(!drag.moved){if(Math.abs(dx)<6)return;pushUndo();drag.moved=true;}
+    const P=curPanel();P.bg='3:'+b.k+':'+Math.max(0,Math.min(1,b.v-dx/b.free)).toFixed(3);const n=bg3(P.bg,w,h),el=st.querySelector('.bg3');if(el)el.setAttribute('transform',`translate(${f1(n.x)} ${f1(n.y)}) scale(${(n.w/C3.size(n.key)[0]).toFixed(4)})`);return;}
+   const [,,w]=curRect(),sc=(w/S.view.z)/st.getBoundingClientRect().width;S.view.cx=drag.cx0-(e.clientX-drag.sx)*sc;S.view.cy=drag.cy0-(e.clientY-drag.sy)*sc;applyView();return;}
   const it=curPanel().items.find(i=>i.id===drag.id);if(!it)return;
   if(drag.pinch&&pointers.size>=2){const ps=[...pointers.values()];const d=Math.hypot(ps[0].x-ps[1].x,ps[0].y-ps[1].y);if(!drag.moved){pushUndo();drag.moved=true;}
    if(it.t==='bub'){it.fs=Math.max(14,Math.min(80,Math.round((drag.pinch.fs0||(drag.pinch.fs0=it.fs||30))*d/drag.pinch.d0)));}else{it.s=Math.max(0.1,Math.min(4,drag.pinch.s0*d/drag.pinch.d0));}
@@ -1408,12 +1672,14 @@ function bindStage(){
   else{const [,,w]=curRect();it.x=drag.ox+dx;it.y=drag.oy+dy;S.snap=Math.abs(it.x-w/2)<w*0.018;if(S.snap)it.x=w/2;}
   liveUpdate(it);
  });
- const end=e=>{pointers.delete(e.pointerId);if(pointers.size>0&&drag&&(drag.pinch||drag.view))return;if(drag&&(drag.view||drag.pan)){drag=null;return;}S.snap=false;if(drag&&drag.moved){saveProject(true);drawSelection();}drag=null;};
+ const end=e=>{pointers.delete(e.pointerId);if(pointers.size>0&&drag&&(drag.pinch||drag.view))return;if(drag&&(drag.view||drag.pan)){if(drag.moved)saveProject(true);drag=null;return;}S.snap=false;if(drag&&drag.moved){saveProject(true);drawSelection();}drag=null;};
  st.addEventListener('pointerup',end);st.addEventListener('pointercancel',end);
  st.addEventListener('wheel',e=>{e.preventDefault();zoomAt(S.view.z*(e.deltaY<0?1.15:1/1.15),e.clientX,e.clientY);},{passive:false});
 }
 function liveUpdate(it){
- const el=$(`#stage .it[data-id="${it.id}"]`);if(el) el.innerHTML=itemSvg(it);drawSelection();
+ const el=$(`#stage .it[data-id="${it.id}"]`);if(el&&(it.t==='h3'||it.t==='p3')&&el.lastElementChild){ // only move the picture: a new <image> would blink
+  const n=document.createElementNS('http://www.w3.org/2000/svg','g');n.innerHTML=itemSvg(it);[...n.children].forEach((a,i)=>{const b=el.children[i];if(b)[...a.attributes].forEach(q=>b.setAttribute(q.name,q.value));});
+ }else if(el) el.innerHTML=itemSvg(it);drawSelection();
 }
 function mutate(fn){pushUndo();fn();saveProject(true);drawStage();}
 function renderCtx(){
@@ -1422,6 +1688,8 @@ function renderCtx(){
  const B=(a,icn,lab,on)=>`<button class="btn${on?' on':''}" data-c="${a}">${ic(icn)}<span>${lab}</span></button>`;
  let s='';
  if(it.t==='char') s+=B('pose','pose',t('pose'))+B('face','face',t('emotion'))+B('fx','star',t('effect'))+B('hold','hand',t('holdItem'))+((it.prop||(it.prop!==false&&(CE.POSES[it.pose]||{}).propF))?B('pplus','zoomin',t('itemBig'))+B('pminus','zoomout',t('itemSmall')):'')+B('swap','flip',t('otherHand'),it.sw)+B('head','face',t('headTurn'))+B('outfit','person',t('outfit'))+B('shoes','shoe',t('shoes'))+B('hat','hat',t('hat'))+B('hair','hair',t('hair'))+B('skin','palette',t('skin'))+B('body','body',t('body'))+B('frame','frame',t('frame'));
+ if(it.t==='h3') s+=B('pose3','pose',t('pose'))+B('emo3','face',t('emotion'));
+ if(it.t==='p3') s+=B('rot','rotate',t('rotate'));
  if(it.t==='food') s+=B('fface','face',t('emotion'))+B('farms','pose',t('arms'));
  if(it.t==='bub') s+=B('text','text',t('text'))+B('btype','bubble',t('type'))+B('font','font',t('font'))+B('fplus','zoomin',t('fontPlus'))+B('fminus','zoomout',t('fontMinus'))+B('wider','wider',t('wider'))+B('narrower','narrower',t('narrower'))+
   (it.kind!=='caption'&&it.kind!=='title'?B('bend','bend',t('bend'),it.bend)+(it.kind!=='radio'?B('tail2','tail2',t('tail2'),it.t2):''):'');
@@ -1430,7 +1698,7 @@ function renderCtx(){
  if(it.t==='img') s+=B('ishape','frame',t('shape'))+B('iborder','box',t('borderLine'),it.border!==false)+B('rot','rotate',t('rotate'));
  if(it.t!=='bub') s+=B('bigger','zoomin',t('bigger'))+B('smaller','zoomout',t('smaller'));
  if(it.t!=='bub'&&it.t!=='sfx') s+=B('flip','flip',t('flip'));
- if(it.t==='char'||it.t==='animal'||it.t==='food') s+=B('shadow','shadow',t('shadow'),it.sh!==false);
+ if(['char','animal','food','h3','p3'].includes(it.t)) s+=B('shadow','shadow',t('shadow'),it.sh!==false);
  s+=B('dup','copy',t('dup'))+B('copy','clip',t('copyItem'))+B('center','center',t('center'))+B('up','up',t('front'))+B('down','down',t('backward'))+B('lock','lock',t('lock'))+B('del','trash',t('del'));
  c.innerHTML=s;
  $$('#ctx [data-c]').forEach(b=>b.onclick=()=>ctxAction(b.dataset.c));
@@ -1466,6 +1734,8 @@ function ctxAction(a){
   case 'center':mutate(()=>{it.x=curRect()[2]/2;});break;
   case 'lock':mutate(()=>{it.lock=true;S.sel=null;});toast(t('lockedHint'));break;
   case 'pose':pickPose(it,k=>mutate(()=>{it.pose=k;it.face=null;delete it.seat;if((CE.POSES[k]||{}).seat&&seatOn(it,curPanel())){}else if(it.frame&&it.frame!=='full')applyFrame(it,it.frame);const veh=curPanel().items.find(c=>c.t==='prop'&&VEH[c.k]&&VEH[c.k].poses.includes(k));if(veh){const n=curPanel().items.filter(c=>c!==it&&c.t==='char'&&(k==='passenger'?c.pose==='passenger':(VEH[veh.k].poses.includes(c.pose)&&c.pose!=='passenger'))).length;seatIn(it,veh,k==='drive'?0:n);}}));break;
+  case 'pose3':{const o={};C3.HERO[it.n].p.forEach(p=>o[p]=C3.POSE[p]);sheet(t('pose'),Object.keys(o).map(p=>{const k=it.n+'_'+p+'_'+it.e;return {v:p,svg:view3(k),label:L3(o[p])};}),p=>mutate(()=>{it.p=p;}),'tall');break;}
+  case 'emo3':sheet(t('emotion'),Object.keys(C3.EMO).filter(e=>e==='smile'||C3.meta[it.n+'_'+it.p+'_'+e]).map(e=>{const k=it.n+'_'+it.p+'_'+e,z=C3.size(k),d=Math.min(190,z[1]*.42);return {v:e,svg:view3(k,it.p==='lie'?null:(m=>{if(!m)return null;const f=it.n.indexOf('f-')===0,q=f?230:190;return `${m[1]-(f?40:35)} ${m[2]-(f?30:40)} ${q} ${q}`;})(C3.meta[it.n+'_'+it.p+'_joy'])),label:L3(C3.EMO[e])};}),e=>mutate(()=>{it.e=e;}),'small');break;
   case 'face':pickFace(it,k=>mutate(()=>{it.face=k;}));break;
   case 'fx':pickFx(it,k=>mutate(()=>{it.fx=k;}));break;
   case 'hold':pickProp(t('holdItem'),k=>mutate(()=>{it.prop=k===null?false:k;}),true);break;
@@ -1474,8 +1744,8 @@ function ctxAction(a){
   case 'hair':pickHair(it,k=>mutate(()=>{it.cfg.head=Object.assign({},it.cfg.head,{head:[k]});}));break;
   case 'skin':pickSkin(hex=>mutate(()=>setSkin(it.cfg,hex)));break;
   case 'frame':pickFrame(it,f=>mutate(()=>applyFrame(it,f)));break;
-  case 'fface':sheet(t('emotion'),CE.FFACES.map(k=>({v:k,svg:`<svg viewBox="40 20 220 220">${CE.food(it.k,k,it.arms)}</svg>`,label:''})),k=>mutate(()=>{it.face=k;}),'small');break;
-  case 'farms':sheet(t('arms'),CE.FARMS.map(k=>({v:k,svg:`<svg viewBox="0 0 300 300">${CE.food(it.k,it.face,k)}</svg>`,label:lmap(I.arms,k)})),k=>mutate(()=>{it.arms=k;}),'small');break;
+  case 'fface':sheet(t('emotion'),CE.FFACES.map(k=>({v:k,svg:`<svg viewBox="40 20 220 220">${foodBody(it.k,k,it.arms)}</svg>`,label:''})),k=>mutate(()=>{it.face=k;}),'small');break;
+  case 'farms':sheet(t('arms'),CE.FARMS.map(k=>({v:k,svg:`<svg viewBox="0 0 300 300">${foodBody(it.k,it.face,k)}</svg>`,label:lmap(I.arms,k)})),k=>mutate(()=>{it.arms=k;}),'small');break;
   case 'font':sheet(t('font'),['sans','comic','loud','type'].map(k=>{const F=FONTS[k];return {v:k,svg:`<svg viewBox="0 0 200 120"><text x="100" y="75" text-anchor="middle" font-family="${F.f}" font-weight="${F.w}" font-size="${Math.round(46*F.k)}" fill="#1b1b1b">${F.up?'АБВ!':'Абв!'}</text></svg>`,label:t('font_'+k)};}),k=>mutate(()=>{it.font=k;}),'small');break;
   case 'body':bodyBox(it);break;
   case 'head':headBox(it);break;
@@ -1562,12 +1832,13 @@ function addAction(a){
  const [,,w,h]=curRect(), P=curPanel();
  if(a==='bg') return pickBg(k=>{if(k==='photo')return pickImage(id=>mutate(()=>{P.bg='img:'+id;}));mutate(()=>{P.bg=k;});});
  if(a==='pmenu') return panelMenu();
+ if(is3()&&['char','prop','animal','food'].includes(a)) return add3(a);
  if(a==='photo') return pickImage((id,ar)=>mutate(()=>{const it={id:uid(),t:'img',k:id,ar,shape:'rect',x:w/2,y:h/2,s:Math.min(w*0.5/300,h*0.5/(300/ar)),r:0,flip:false};P.items.push(it);S.sel=it.id;}));
  if(a==='char') return pickChar(c=>mutate(()=>{const it={id:uid(),t:'char',nm:c.name,cfg:clone(c.config),pose:c.defaultPose||'stand',face:null,fx:null,prop:null,x:w*[0.3,0.7,0.5,0.15,0.85][P.items.filter(i=>i.t==='char').length%5],y:h-18,s:defaultScale(),flip:P.items.filter(i=>i.t==='char').length%2===1};P.items.push(it);S.sel=it.id;}));
  if(a==='bub') return pickBubble(k=>mutate(()=>{const bw=Math.min(w*0.55,420);const it={id:uid(),t:'bub',kind:k,text:t('helloBubble'),x:w/2,y:Math.max(90,h*0.16),w:bw,h:110,fs:Math.round(Math.max(22,Math.min(34,w/22))),tdx:0,tdy:(k==='caption'||k==='title')?0:h*0.18};if(k==='title'){it.text=t('titleSample');it.fs=Math.round(it.fs*1.4);}P.items.push(it);S.sel=it.id;}));
  if(a==='prop') return pickProp(t('addProp'),k=>{if(!k)return;mutate(()=>{const it={id:uid(),t:'prop',k,x:w/2,y:h*0.7,s:defaultScale()*0.9,r:0,flip:false};if(/^table_(front|cloth)/.test(k)){it.s=w*1.04/200;it.x=w/2;it.y=h*0.86-50*it.s;}const vh=VEH[k];if(vh){it.s=Math.min(defaultScale()*vh.k*0.85,w*0.98/200);it.y=vh.air?h*0.45:h-18-92*it.s;}P.items.push(it);S.sel=it.id;if(vh)seatAll(it);});});
  if(a==='animal') return pickAnimal(k=>mutate(()=>{const it={id:uid(),t:'animal',k,x:w/2,y:h-18,s:defaultScale()*0.9,flip:false};P.items.push(it);S.sel=it.id;}));
- if(a==='food') return sheet(t('addFood'),Object.keys(CE.FOOD).map(k=>({v:k,svg:`<svg viewBox="0 0 300 300">${CE.food(k,'smile','down')}</svg>`,label:foodName(k)})),k=>mutate(()=>{const it={id:uid(),t:'food',k,face:'smile',arms:'down',x:w*[0.3,0.7,0.5][P.items.filter(i=>i.t==='food').length%3],y:h-18,s:Math.min(h*0.62/290,w*0.45/300),flip:P.items.filter(i=>i.t==='food').length%2===1};P.items.push(it);S.sel=it.id;}));
+ if(a==='food') return sheet(t('addFood'),Object.keys(CE.FOOD).map(k=>({v:k,svg:`<svg viewBox="0 0 300 300">${foodBody(k,'smile','down')}</svg>`,label:foodName(k)})),k=>mutate(()=>{const it={id:uid(),t:'food',k,face:'smile',arms:'down',x:w*[0.3,0.7,0.5][P.items.filter(i=>i.t==='food').length%3],y:h-18,s:Math.min(h*0.62/290,w*0.45/300),flip:P.items.filter(i=>i.t==='food').length%2===1};P.items.push(it);S.sel=it.id;}));
  if(a==='sfx') return pickSfx(sf=>mutate(()=>{const it=Object.assign({id:uid(),t:'sfx',x:w/2,y:h*0.3,s:defaultScale()*0.9,r:-8},sf);P.items.push(it);S.sel=it.id;}));
 }
 /* previous panel (also the last panel of the previous page) */
@@ -1585,18 +1856,21 @@ function panelMenu(){
  A.push(cell('shape','frame',t('panelShape')),cell('fx','star',t('panelFx')),cell('filter','palette',t('filter')),cell('blur','image',P.blur?t('blurOff'):t('blurOn')),cell('mirror','flip',t('mirror')),cell('clear','trash',t('clearPanel')));
  sheet(t('panelMenu'),A,v=>{
   if(v==='copyPrev'){const go=()=>mutate(()=>copyInto(pv[0],pv[1]));if(P.items.length)confirmBox(t('replaceQ'),go);else go();}
+  if(v==='paste'&&!fits3(S.clip)) return toast(t('pasteStyle'));
   if(v==='paste') mutate(()=>{const c=newIds([clone(S.clip)])[0];delete c.seat;delete c.lock;delete c.hid;P.items.push(c);S.sel=c.id;});
   if(v==='shape') sheet(t('panelShape'),['rect','round','slantL','slantR','circle','none'].map(k=>({v:k,svg:`<svg viewBox="-10 -10 220 160">${shapeEl(0,0,200,140,k,0).replace('/>',` fill="#f9e79f" stroke="#1b1b1b" stroke-width="${k==='none'?0:8}"/>`)}</svg>`,label:t('ps_'+k)})),k=>mutate(()=>{if(k==='rect')delete P.shape;else P.shape=k;}),'small');
   if(v==='fx') sheet(t('panelFx'),['none','speed','flash','vignette','dark','dots'].map(k=>({v:k,svg:`<svg viewBox="0 0 300 210"><rect width="300" height="210" fill="#d6eaf8"/>${fxUnder(k,300,210)}<circle cx="150" cy="110" r="34" fill="#f4d03f" stroke="#1b1b1b" stroke-width="5"/>${fxOver(k,300,210)}</svg>`,label:t('pfx_'+k)})),k=>mutate(()=>{if(k==='none')delete P.fx;else P.fx=k;}),'wide');
   if(v==='filter') sheet(t('filter'),['none','sepia','bw'].map(k=>({v:k,svg:`<svg viewBox="0 0 300 210"><g${k==='none'?'':` filter="url(#${k==='bw'?'cmBw':'cmSepia'})"`}><rect width="300" height="210" fill="#5dade2"/><rect y="140" width="300" height="70" fill="#27ae60"/><circle cx="230" cy="55" r="30" fill="#f4d03f"/><rect x="60" y="80" width="80" height="80" fill="#e74c3c" stroke="#1b1b1b" stroke-width="5"/></g></svg>`,label:t('flt_'+k)})),k=>mutate(()=>{if(k==='none')delete P.flt;else P.flt=k;}),'wide');
   if(v==='blur') mutate(()=>{if(P.blur)delete P.blur;else P.blur=1;});
-  if(v==='mirror') mutate(()=>{const [,,w]=curRect();P.items.forEach(i=>{i.x=w-i.x;if(i.t==='bub'){i.tdx=-(i.tdx||0);if(i.t2)i.t2=[-i.t2[0],i.t2[1]];}else if(i.t!=='sfx')i.flip=!i.flip;if(i.r)i.r=(360-i.r)%360;});});
+  if(v==='mirror') mutate(()=>{const [,,w]=curRect();if(P.bg&&P.bg.indexOf('3:')===0){const b=bg3(P.bg,w,1);P.bg='3:'+b.k+':'+(1-b.v).toFixed(3);}P.items.forEach(i=>{i.x=w-i.x;if(i.t==='bub'){i.tdx=-(i.tdx||0);if(i.t2)i.t2=[-i.t2[0],i.t2[1]];}else if(i.t!=='sfx')i.flip=!i.flip;if(i.r)i.r=(360-i.r)%360;});});
   if(v==='clear') confirmBox(t('clearQ'),()=>mutate(()=>{P.items=[];S.sel=null;}));
  });
 }
 function itemLabel(it){
  if(it.t==='char') return it.nm?translit(it.nm):t('addChar');
  if(it.t==='bub') return '“'+plain(it.text||'').slice(0,22)+((it.text||'').length>22?'…':'')+'”';
+ if(it.t==='h3') return L3(C3.name('h3',it.n));
+ if(it.t==='p3') return L3(C3.name('p3',it.k));
  if(it.t==='prop') return propName(it.k);
  if(it.t==='animal') return animalName(it.k);
  if(it.t==='food') return foodName(it.k);
@@ -1604,7 +1878,7 @@ function itemLabel(it){
  if(it.t==='img') return t('addPhoto');
  return '?';
 }
-const LICON={char:'person',bub:'bubble',prop:'box',animal:'paw',food:'food',sfx:'sound',img:'photo'};
+const LICON={h3:'person',p3:'box',char:'person',bub:'bubble',prop:'box',animal:'paw',food:'food',sfx:'sound',img:'photo'};
 function layersBox(){
  const P=curPanel(),m=$('#modal');
  const draw=()=>{const L=P.items.slice().reverse();
@@ -1635,13 +1909,30 @@ function sheet(title,cells,onPick,cls){
 const fig=(pose,cfg,vb,o)=>`<svg viewBox="${vb||'80 60 540 880'}">${CE.figure(Object.assign({},CE.POSES[pose]),cfg,o||{})}</svg>`;
 const HEADVB='170 90 300 300';
 function pickChar(cb){sheet(t('addChar'),CE.CHARS.map(c=>({v:c,svg:fig('stand',c.config),label:translit(c.name)+' · '+countryName(c.country)})),cb,'tall');}
+const view3=(k,vb)=>{const z=C3.size(k);return `<svg viewBox="${vb||`0 0 ${z[0]} ${z[1]}`}">${C3.img(k)}</svg>`;};
+function pick3(title,o,cb){sheet(title,Object.keys(o).map(k=>({v:k,svg:view3('pr_'+k),label:L3(o[k])})),cb,'small');}
+function pickHero3(cb){const c=S.hcat||'family';sheet(t('addChar'),C3.HEROC[c].filter(n=>C3.HERO[n]).map(n=>({v:n,svg:C3.thumb(n+'_stand_smile','0 0 240 300'),label:L3(C3.HERO[n].n)})),cb,'tall');
+ chips3(c,Object.keys(C3.HEROC),'hc_',k=>{S.hcat=k;pickHero3(cb);});}
+function pickObj3(title,_,cb){const c=S.ocat||'school';pick3(title,C3.OBJC[c],cb);
+ chips3(c,Object.keys(C3.OBJC),'oc_',k=>{S.ocat=k;pickObj3(title,_,cb);});}
+function add3(a){ // adding things to a 3D comic
+ const [,,w,h]=curRect(),P=curPanel(),u=Math.min(h/670,w/400),put=it=>mutate(()=>{it.id=uid();P.items.push(it);S.sel=it.id;});
+ if(a==='char') pickHero3(n=>{const c=P.items.filter(i=>i.t==='h3').length;put({t:'h3',n,p:'stand',e:'smile',x:w*[.3,.7,.5,.15,.85][c%5],y:h-25*u,s:.76*u,flip:c%2===1});});
+ else (a==='prop'?pickObj3:pick3)(t(a==='prop'?'addProp':a==='animal'?'addAnimal':'addFood'),a==='animal'?C3.ANI:C3.EAT,k=>{const air=C3.AIR.includes(k);put(Object.assign({t:'p3',k,x:w/2,y:air?h*.45:h-28*u,s:.5*u,r:0,flip:false},air?{sh:false}:{}));});
+}
+const fits3=it=>it.t==='h3'||it.t==='p3'?is3():!(is3()&&['char','prop','animal','food'].includes(it.t)); // 2D and 3D figures are not mixed
 function pickPose(it,cb){sheet(t('pose'),Object.keys(CE.POSES).map(k=>({v:k,svg:fig(k,it.cfg,'20 40 660 900'),label:poseName(k)})),cb,'tall');}
 function pickFace(it,cb){sheet(t('emotion'),CE.FACES.map(k=>({v:k,svg:`<svg viewBox="${HEADVB}">${CE.figure(Object.assign({},CE.POSES.stand,{face:k}),it.cfg,{})}</svg>`,label:''})),cb,'small');}
 function pickFx(it,cb){const ks=Object.keys(CE.FX);sheet(t('effect'),[{v:null,svg:`<svg viewBox="0 0 48 48" class="ic">${'<path d="'+ICON.close+'"/>'}</svg>`,label:t('none')}].concat(ks.map(k=>({v:k,svg:`<svg viewBox="100 20 440 400">${CE.figure(Object.assign({},CE.POSES.stand),it.cfg,{fx:k})}</svg>`,label:lmap(I.fx,k)}))),cb,'small');}
-function pickProp(title,cb,allowNone){const cells=Object.keys(CE.PROPS).map(k=>({v:k,svg:`<svg viewBox="0 0 200 200">${CE.PROPS[k][1]}</svg>`,label:propName(k)}));if(allowNone)cells.unshift({v:null,svg:`<svg viewBox="0 0 48 48" class="ic"><path d="${ICON.close}"/></svg>`,label:t('none')});sheet(title,cells,cb,'small');}
-function pickAnimal(cb){sheet(t('addAnimal'),Object.keys(CE.ANIMALS).map(k=>({v:k,svg:`<svg viewBox="0 0 300 240">${CE.ANIMALS[k][1]}</svg>`,label:animalName(k)})),cb);}
+function pickProp(title,cb,allowNone){const cells=Object.keys(CE.PROPS).map(k=>({v:k,svg:`<svg viewBox="0 0 200 200">${propBody(k)}</svg>`,label:propName(k)}));if(allowNone)cells.unshift({v:null,svg:`<svg viewBox="0 0 48 48" class="ic"><path d="${ICON.close}"/></svg>`,label:t('none')});sheet(title,cells,cb,'small');}
+function pickAnimal(cb){sheet(t('addAnimal'),Object.keys(CE.ANIMALS).map(k=>({v:k,svg:`<svg viewBox="0 0 300 240">${animalBody(k)}</svg>`,label:animalName(k)})),cb);}
 const WF=[['wf:#f5e6c8:#a0703c','wallFloor'],['wf:#d6eaf8:#7f8c8d','wallFloor'],['wf:#d5f5e3:#c8a165','wallFloor'],['wf:#fadbd8:#b9805a','wallFloor'],['wf:#e8daef:#e8daef:s','wallOnly'],['wf:#f9e79f:#f9e79f:s','wallOnly'],['wf:#d6eaf8:#82c46c','floorOnly'],['wf:#fdfefe:#c8a165','floorOnly']];
-function pickBg(cb){const cols=['#fdfefe','#f9e79f','#d6eaf8','#fadbd8','#d5f5e3','#e8daef','#1b2a49'];sheet(t('background'),[{v:'photo',svg:`<svg viewBox="0 0 1000 700"><rect width="1000" height="700" fill="#eaf2f8"/><g transform="translate(260 110) scale(10)" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linejoin="round"><path d="${ICON.photo}"/></g></svg>`,label:t('bgPhoto')}].concat(WF.map(([k,l])=>({v:k,svg:`<svg viewBox="0 0 1000 700">${bgSvg(k,1000,700)}</svg>`,label:t(l)})),Object.keys(CE.BG).map(k=>({v:k,svg:`<svg viewBox="0 0 1000 700">${CE.BG[k].s}</svg>`,label:bgName(k)}))).concat(cols.map(c=>({v:c,svg:`<svg viewBox="0 0 10 7"><rect width="10" height="7" fill="${c}" stroke="#1b1b1b" stroke-width=".3"/></svg>`,label:t('colors')}))),cb,'wide');}
+function pickBg(cb){if(is3())return pickBg3(cb);const cols=['#fdfefe','#f9e79f','#d6eaf8','#fadbd8','#d5f5e3','#e8daef','#1b2a49'];sheet(t('background'),[{v:'photo',svg:`<svg viewBox="0 0 1000 700"><rect width="1000" height="700" fill="#eaf2f8"/><g transform="translate(260 110) scale(10)" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linejoin="round"><path d="${ICON.photo}"/></g></svg>`,label:t('bgPhoto')}].concat(WF.map(([k,l])=>({v:k,svg:`<svg viewBox="0 0 1000 700">${bgSvg(k,1000,700)}</svg>`,label:t(l)})),Object.keys(CE.BG).map(k=>({v:k,svg:`<svg viewBox="0 0 1000 700">${bgOf(k).s}</svg>`,label:bgName(k)}))).concat(cols.map(c=>({v:c,svg:`<svg viewBox="0 0 10 7"><rect width="10" height="7" fill="${c}" stroke="#1b1b1b" stroke-width=".3"/></svg>`,label:t('colors')}))),cb,'wide');}
+function chips3(cur,O,pre,go){const g=$('#sheet .sgrid');g.insertAdjacentHTML('beforebegin',`<div class="catrow">${O.map(k=>`<button class="chip${k===cur?' on':''}" data-oc="${k}">${t(pre+k)}</button>`).join('')}</div>`);
+ $$('#sheet [data-oc]').forEach(b=>b.onclick=()=>{const x=$('#sheet .catrow').scrollLeft;go(b.dataset.oc);$('#sheet .catrow').scrollLeft=x;});}
+function pickBg3(cb){const c=S.bcat||'rooms',cols=['#fdfefe','#f9e79f','#d6eaf8','#fadbd8','#d5f5e3','#e8daef','#1b2a49'];
+ sheet(t('background'),c==='plain'?[{v:'photo',svg:`<svg viewBox="0 0 1000 700"><rect width="1000" height="700" fill="#eaf2f8"/><g transform="translate(260 110) scale(10)" fill="none" stroke="#1b1b1b" stroke-width="3.5" stroke-linejoin="round"><path d="${ICON.photo}"/></g></svg>`,label:t('bgPhoto')}].concat(cols.map(k=>({v:k,svg:`<svg viewBox="0 0 10 7"><rect width="10" height="7" fill="${k}" stroke="#1b1b1b" stroke-width=".3"/></svg>`,label:t('colors')}))):Object.keys(C3.BGC[c]).map(k=>({v:'3:'+k,svg:C3.thumb('bg_'+k),label:L3(C3.BGS[k])})),cb,'wide');
+ chips3(c,Object.keys(C3.BGC).concat('plain'),'bc_',k=>{S.bcat=k;pickBg3(cb);});}
 function pickBubble(cb){const kinds=['speech','rsquare','think','shout','whisper','caption','radio','title'];sheet(t('type'),kinds.map(k=>({v:k,svg:`<svg viewBox="0 0 300 230">${bubbleSvg({kind:k,text:'',x:150,y:95,w:250,h:130,tdx:-50,tdy:110})}</svg>`,label:lmap(I.bubbles,k)})),cb);}
 function pickSfx(cb){const cells=CE.SFX.map(([tx,b,f])=>({v:{text:tx,bg:b,fg:f},svg:`<svg viewBox="-150 -110 300 220">${CE.burst(0,0,92,b)}<text x="0" y="12" text-anchor="middle" font-family="sans-serif" font-size="${tx.length>4?30:40}" font-weight="bold" fill="${f}" stroke="#1b1b1b" stroke-width="2">${esc(tx)}</text></svg>`,label:''}));cells.push({v:'custom',svg:`<svg viewBox="0 0 48 48" class="ic"><path d="${ICON.text}"/></svg>`,label:t('customText')});
  sheet(t('addSfx'),cells,v=>{if(v==='custom')textBox(t('enterText'),'',tx=>{if(tx.trim())cb({text:tx.trim().toUpperCase(),bg:'#f4d03f',fg:'#c0392b'});});else cb(v);});}
@@ -1719,7 +2010,7 @@ function confirmBox(q,cb){
 window.ComicApp={
  back(){
   if($('#modal').classList.contains('on')){closeModal();return true;}
-  if($('#sheet').classList.contains('on')){$('#sheet').classList.remove('on');$('#sheet').innerHTML='';return true;}
+  if($('#sheet').classList.contains('on')){closePanel();return true;}
   if(S.screen==='panel'){S.sel=null;saveProject(true);renderPage();show('page');return true;}
   if(S.screen==='page'&&S.resize){S.resize=false;renderPage();return true;}
   if(S.screen==='page'){saveProject(true);renderHome();show('home');return true;}
@@ -1729,6 +2020,12 @@ window.ComicApp={
   return false;
  },
  state(){return S;},
+ onPremium(ev){ // called by Store.swift: something changed or a purchase / restore has finished
+  readPrem();const k=$('#sheet').dataset.k;
+  if(S.screen==='home')renderHome();
+  if(k==='prem')showPremium();else if(k==='set')showSettings();
+  if(ev)toast(t({thanks:'premThanks',pending:'premPending',restored:'premOn',none:'premNone',na:'premNA'}[ev]));
+ },
  svg(i,exp){return pageSvg(S.proj.pages[i],exp!==false);}
 };
 window.addEventListener('resize',()=>{if(S.screen==='panel'){fitStage();drawSelection();}});
@@ -1738,6 +2035,6 @@ window.addEventListener('pagehide',()=>{if(S.proj&&(S.screen==='panel'||S.screen
 
 /* ---------- start ---------- */
 document.getElementById('defs').innerHTML=CE.DEFS+XDEFS;
-applyOrient();applyUiTheme();
+applyOrient();applyUiTheme();readPrem();
 if(!S.lang){renderLang();show('lang');}else{document.documentElement.lang=S.lang;renderHome();show('home');}
 })();
